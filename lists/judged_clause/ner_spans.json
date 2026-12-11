@@ -1,0 +1,177 @@
+{
+ "2": {
+  "gold_span": [
+   18,
+   21,
+   "CV_LAW"
+  ],
+  "sft_span": null,
+  "kind": "누락"
+ },
+ "4": {
+  "gold_span": [
+   19,
+   21,
+   "QT_ADDRESS"
+  ],
+  "sft_span": [
+   19,
+   21,
+   "LCP_COUNTY"
+  ],
+  "kind": "라벨만"
+ },
+ "7": {
+  "gold_span": [
+   12,
+   19,
+   "TMI_PROJECT"
+  ],
+  "sft_span": null,
+  "kind": "누락"
+ },
+ "8": {
+  "gold_span": [
+   117,
+   122,
+   "AF_ROAD"
+  ],
+  "sft_span": [
+   117,
+   122,
+   "AF_TRANSPORT"
+  ],
+  "kind": "라벨만"
+ },
+ "13": {
+  "gold_span": [
+   27,
+   31,
+   "LCG_CONTINENT"
+  ],
+  "sft_span": [
+   27,
+   31,
+   "LC_SPACE"
+  ],
+  "kind": "라벨만"
+ },
+ "17": {
+  "gold_span": [
+   0,
+   2,
+   "CV_FOOD"
+  ],
+  "sft_span": [
+   0,
+   6,
+   "EV_OTHERS"
+  ],
+  "kind": "범위"
+ },
+ "18": {
+  "gold_span": [
+   9,
+   12,
+   "OGG_ECONOMY"
+  ],
+  "sft_span": [
+   9,
+   15,
+   "OGG_ECONOMY"
+  ],
+  "kind": "범위"
+ },
+ "20": {
+  "gold_span": [
+   104,
+   107,
+   "QT_ORDER"
+  ],
+  "sft_span": null,
+  "kind": "누락"
+ },
+ "31": {
+  "gold_span": [
+   36,
+   38,
+   "AFA_DOCUMENT"
+  ],
+  "sft_span": [
+   36,
+   38,
+   "AFA_ART_CRAFT"
+  ],
+  "kind": "라벨만"
+ },
+ "33": {
+  "gold_span": [
+   60,
+   68,
+   "OGG_ECONOMY"
+  ],
+  "sft_span": null,
+  "kind": "누락"
+ },
+ "37": {
+  "gold_span": [
+   25,
+   29,
+   "QT_ORDER"
+  ],
+  "sft_span": [
+   25,
+   29,
+   "DT_YEAR"
+  ],
+  "kind": "라벨만"
+ },
+ "41": {
+  "gold_span": [
+   1,
+   21,
+   "TMI_PROJECT"
+  ],
+  "sft_span": [
+   0,
+   22,
+   "TMI_PROJECT"
+  ],
+  "kind": "범위"
+ },
+ "42": {
+  "gold_span": null,
+  "sft_span": [
+   31,
+   33,
+   "TR_SCIENCE"
+  ],
+  "kind": "과잉"
+ },
+ "48": {
+  "gold_span": [
+   75,
+   96,
+   "OGG_SCIENCE"
+  ],
+  "sft_span": [
+   75,
+   96,
+   "OGG_POLITICS"
+  ],
+  "kind": "라벨만"
+ },
+ "49": {
+  "gold_span": [
+   47,
+   58,
+   "TMI_PROJECT"
+  ],
+  "sft_span": [
+   47,
+   55,
+   "AF_BUILDING"
+  ],
+  "kind": "범위"
+ }
+}

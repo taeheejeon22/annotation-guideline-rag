@@ -1,0 +1,22 @@
+# Container used for the seed-22 SFT/RAFT training and test evaluation of Tasks 1-2 (configs/training.json "environment").
+#   docker build -f docker/Dockerfile.sft -t annotation-sft .
+#   docker run --gpus all -v <HF cache>:/llm/huggingface -v "$PWD":/workspace -it annotation-sft
+FROM pytorch/pytorch:2.10.0-cuda12.8-cudnn9-runtime
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+
+WORKDIR /workspace
+COPY docker/requirements-sft.txt pyproject.toml README.md ./
+COPY src ./src
+# The pinned Transformers commit is installed after the requirements so pip keeps it; [rag] comes last.
+RUN python -m pip install --upgrade pip --break-system-packages && \
+    python -m pip install --break-system-packages -r requirements-sft.txt && \
+    python -m pip install --break-system-packages --no-deps \
+      "transformers @ git+https://github.com/huggingface/transformers.git@abd76d121e6230e4a1386332863dba4c27d416e0" && \
+    python -m pip install --break-system-packages ".[rag]"
+
+COPY . .
+CMD ["bash"]

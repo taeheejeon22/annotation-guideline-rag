@@ -1,0 +1,71 @@
+{
+  "morphology": {
+    "train": {
+      "items": 10000,
+      "eojeols": 153467,
+      "morphemes": 349965,
+      "entities": null,
+      "distinct_tags": 46
+    },
+    "dev": {
+      "items": 1250,
+      "eojeols": 19633,
+      "morphemes": 44883,
+      "entities": null,
+      "distinct_tags": 46
+    },
+    "test": {
+      "items": 1250,
+      "eojeols": 18977,
+      "morphemes": 43315,
+      "entities": null,
+      "distinct_tags": 45
+    }
+  },
+  "dependency": {
+    "train": {
+      "items": 10000,
+      "eojeols": 131288,
+      "morphemes": null,
+      "entities": null,
+      "distinct_tags": 32
+    },
+    "dev": {
+      "items": 1250,
+      "eojeols": 16520,
+      "morphemes": null,
+      "entities": null,
+      "distinct_tags": 26
+    },
+    "test": {
+      "items": 1250,
+      "eojeols": 16586,
+      "morphemes": null,
+      "entities": null,
+      "distinct_tags": 26
+    }
+  },
+  "ner": {
+    "train": {
+      "items": 10000,
+      "eojeols": 190731,
+      "morphemes": null,
+      "entities": 40244,
+      "distinct_tags": 144
+    },
+    "dev": {
+      "items": 1250,
+      "eojeols": 23243,
+      "morphemes": null,
+      "entities": 4882,
+      "distinct_tags": 126
+    },
+    "test": {
+      "items": 1250,
+      "eojeols": 23478,
+      "morphemes": null,
+      "entities": 4861,
+      "distinct_tags": 118
+    }
+  }
+}

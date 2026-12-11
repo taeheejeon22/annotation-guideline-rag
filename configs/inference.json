@@ -1,0 +1,174 @@
+[
+  {
+    "task": "morphology",
+    "condition": "SFT, SFT+RAG, RAFT, RAFT+RAG",
+    "model": "Gemma 4 12B",
+    "do_sample": false,
+    "format_retries": 1,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {},
+    "recorded_in": "code: scripts/train_evidence_sft.py EVAL_DECODING (training max_length 6144 + max_new_tokens 768)",
+    "scored_attempt": "first (the retry answer is not used in the paper's tables)"
+  },
+  {
+    "task": "morphology",
+    "condition": "SFT, SFT+RAG, RAFT, RAFT+RAG",
+    "model": "Qwen 3.8 27B",
+    "do_sample": false,
+    "format_retries": 1,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {
+      "enable_thinking": false
+    },
+    "recorded_in": "code: scripts/train_evidence_sft.py EVAL_DECODING (training max_length 6144 + max_new_tokens 768)",
+    "scored_attempt": "first (the retry answer is not used in the paper's tables)"
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla",
+    "model": "Gemma 4 12B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 2560,
+    "max_new_tokens": 768,
+    "template_extras": {},
+    "recorded_in": "run log"
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla",
+    "model": "Qwen 3.8 27B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 2560,
+    "max_new_tokens": 768,
+    "template_extras": {
+      "enable_thinking": false
+    },
+    "recorded_in": "run log"
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla+RAG",
+    "model": "Gemma 4 12B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {},
+    "recorded_in": "run log"
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla+RAG",
+    "model": "Qwen 3.8 27B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {
+      "enable_thinking": false
+    },
+    "recorded_in": "run log"
+  },
+  {
+    "task": "dependency",
+    "condition": "SFT, SFT+RAG, RAFT, RAFT+RAG",
+    "model": "Gemma 4 12B",
+    "do_sample": false,
+    "format_retries": 1,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {},
+    "recorded_in": "code: scripts/train_evidence_sft.py EVAL_DECODING (training max_length 6144 + max_new_tokens 768)",
+    "scored_attempt": "first (the retry answer is not used in the paper's tables)"
+  },
+  {
+    "task": "dependency",
+    "condition": "SFT, SFT+RAG, RAFT, RAFT+RAG",
+    "model": "Qwen 3.8 27B",
+    "do_sample": false,
+    "format_retries": 1,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {
+      "enable_thinking": false
+    },
+    "recorded_in": "code: scripts/train_evidence_sft.py EVAL_DECODING (training max_length 6144 + max_new_tokens 768)",
+    "scored_attempt": "first (the retry answer is not used in the paper's tables)"
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla",
+    "model": "Gemma 4 12B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 2048,
+    "max_new_tokens": 768,
+    "template_extras": {},
+    "recorded_in": "run log"
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla",
+    "model": "Qwen 3.8 27B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 2048,
+    "max_new_tokens": 768,
+    "template_extras": {
+      "enable_thinking": false
+    },
+    "recorded_in": "run log"
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla+RAG",
+    "model": "Gemma 4 12B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {},
+    "recorded_in": "run log"
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla+RAG",
+    "model": "Qwen 3.8 27B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 6912,
+    "max_new_tokens": 768,
+    "template_extras": {
+      "enable_thinking": false
+    },
+    "recorded_in": "run log"
+  },
+  {
+    "task": "ner",
+    "condition": "all six conditions",
+    "model": "Gemma 4 12B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 7680,
+    "max_new_tokens": 1536,
+    "template_extras": {},
+    "recorded_in": "run config"
+  },
+  {
+    "task": "ner",
+    "condition": "all six conditions",
+    "model": "Qwen 3.8 27B",
+    "do_sample": false,
+    "format_retries": 0,
+    "max_length": 7680,
+    "max_new_tokens": 1536,
+    "template_extras": {
+      "enable_thinking": false
+    },
+    "recorded_in": "run config"
+  }
+]

@@ -1,0 +1,241 @@
+{
+  "meta": {
+    "name": "2021년 구문 분석 말뭉치 구축 지침 표지 집합",
+    "task": "DP",
+    "edition": "2021",
+    "source": "국립국어원(2021) 「구문 분석 말뭉치 구축」 최종보고서 제3장 2절 2.1~2.2",
+    "n_phrase": 9,
+    "n_function": 6,
+    "n_combinations": 15,
+    "note": "구문 표지 9개, 기능 표지 6개. 2025년 판본은 구문 15개로 늘었다. 지침 본문에 실제로 나타난 결합형만 combinations 에 담았다."
+  },
+  "tags": [
+    {
+      "tag": "NP",
+      "ko": "체언구",
+      "kind": "구문 표지",
+      "definition": "체언(명사, 대명사, 수사) 또는 외국 문자·숫자를 비롯한 미등재어",
+      "aliases": [
+        "체언구"
+      ]
+    },
+    {
+      "tag": "VP",
+      "ko": "용언구",
+      "kind": "구문 표지",
+      "definition": "용언(동사, 형용사, 보조 용언)",
+      "aliases": [
+        "용언구"
+      ]
+    },
+    {
+      "tag": "AP",
+      "ko": "부사구",
+      "kind": "구문 표지",
+      "definition": "부사구",
+      "aliases": [
+        "부사구"
+      ]
+    },
+    {
+      "tag": "VNP",
+      "ko": "긍정 지정사구",
+      "kind": "구문 표지",
+      "definition": "명사+이다",
+      "aliases": [
+        "긍정 지정사구"
+      ]
+    },
+    {
+      "tag": "DP",
+      "ko": "관형사구",
+      "kind": "구문 표지",
+      "definition": "관형사구",
+      "aliases": [
+        "관형사구"
+      ]
+    },
+    {
+      "tag": "IP",
+      "ko": "감탄사구",
+      "kind": "구문 표지",
+      "definition": "호칭 및 대답 등의 표현",
+      "aliases": [
+        "감탄사구"
+      ]
+    },
+    {
+      "tag": "X",
+      "ko": "의사 구",
+      "kind": "구문 표지",
+      "definition": "조사 단독 어절 또는 기호 등, 외국어",
+      "aliases": [
+        "의사 구"
+      ]
+    },
+    {
+      "tag": "L",
+      "ko": "왼쪽 부호",
+      "kind": "구문 표지",
+      "definition": "왼쪽 괄호 및 따옴표",
+      "aliases": [
+        "왼쪽 부호"
+      ]
+    },
+    {
+      "tag": "R",
+      "ko": "오른쪽 부호",
+      "kind": "구문 표지",
+      "definition": "오른쪽 괄호 및 따옴표",
+      "aliases": [
+        "오른쪽 부호"
+      ]
+    },
+    {
+      "tag": "SBJ",
+      "ko": "주어",
+      "kind": "기능 표지",
+      "definition": "주어",
+      "aliases": [
+        "주어"
+      ]
+    },
+    {
+      "tag": "OBJ",
+      "ko": "목적어",
+      "kind": "기능 표지",
+      "definition": "목적어",
+      "aliases": [
+        "목적어"
+      ]
+    },
+    {
+      "tag": "MOD",
+      "ko": "관형어",
+      "kind": "기능 표지",
+      "definition": "체언 수식어",
+      "aliases": [
+        "관형어"
+      ]
+    },
+    {
+      "tag": "AJT",
+      "ko": "부사어",
+      "kind": "기능 표지",
+      "definition": "용언 수식어",
+      "aliases": [
+        "부사어"
+      ]
+    },
+    {
+      "tag": "CMP",
+      "ko": "보어",
+      "kind": "기능 표지",
+      "definition": "보격 조사가 부착된 성분 등",
+      "aliases": [
+        "보어"
+      ]
+    },
+    {
+      "tag": "CNJ",
+      "ko": "접속어",
+      "kind": "기능 표지",
+      "definition": "'~와/과' 접속",
+      "aliases": [
+        "접속어"
+      ]
+    }
+  ],
+  "combinations": [
+    {
+      "tag": "AP_OBJ",
+      "ko": "부사구 목적어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "NP_AJT",
+      "ko": "체언구 부사어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "NP_CMP",
+      "ko": "체언구 보어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "NP_CNJ",
+      "ko": "체언구 접속어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "NP_MOD",
+      "ko": "체언구 관형어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "NP_OBJ",
+      "ko": "체언구 목적어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "NP_SBJ",
+      "ko": "체언구 주어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "VNP_AJT",
+      "ko": "긍정 지정사구 부사어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "VNP_MOD",
+      "ko": "긍정 지정사구 관형어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "VP_AJT",
+      "ko": "용언구 부사어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "VP_CMP",
+      "ko": "용언구 보어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "VP_MOD",
+      "ko": "용언구 관형어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "VP_OBJ",
+      "ko": "용언구 목적어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "X_MOD",
+      "ko": "의사 구 관형어",
+      "kind": "결합형",
+      "aliases": []
+    },
+    {
+      "tag": "X_SBJ",
+      "ko": "의사 구 주어",
+      "kind": "결합형",
+      "aliases": []
+    }
+  ]
+}

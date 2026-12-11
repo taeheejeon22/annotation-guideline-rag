@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "name": "2019년 형태 분석 말뭉치 구축 지침 품사 태그셋",
+    "task": "MP",
+    "edition": "2019",
+    "source": "국립국어원(2019) 「형태 분석 말뭉치 구축」 최종보고서 제3장 2절, 국립국어원 형태 분석 말뭉치(버전 1.1) 배포 설명서",
+    "n_tags": 47,
+    "note": "2025년 지침에서 NF(명사추정범주)·NV(용언추정범주)가 삭제되었다. 2019년 판본에는 있으므로 되살렸다. NAP 는 2019년 판본에 없다. '하다' 등 동사파생접미사(XSV)의 분리 여부가 두 판본의 가장 큰 차이다.",
+    "diff_from_2025": {
+      "added_back": [
+        "NF",
+        "NV"
+      ],
+      "dropped": [
+        "NAP"
+      ]
+    }
+  },
+  "tags": [
+    {
+      "tag": "NNG",
+      "ko": "일반명사",
+      "category": "체언",
+      "subcategory": "명사",
+      "expansion": "Noun + Noun + General",
+      "confidence": "high",
+      "aliases": [
+        "일반 명사",
+        "보통명사"
+      ]
+    },
+    {
+      "tag": "NNP",
+      "ko": "고유명사",
+      "category": "체언",
+      "subcategory": "명사",
+      "expansion": "Noun + Noun + Proper",
+      "confidence": "high",
+      "aliases": [
+        "고유 명사",
+        "고유명"
+      ]
+    },
+    {
+      "tag": "NNB",
+      "ko": "의존명사",
+      "category": "체언",
+      "subcategory": "명사",
+      "expansion": "Noun + Noun + Bound",
+      "confidence": "high",
+      "aliases": [
+        "의존 명사",
+        "형식명사",
+        "불완전명사"
+      ]
+    },
+    {
+      "tag": "NP",
+      "ko": "대명사",
+      "category": "체언",
+      "subcategory": "대명사",
+      "expansion": "Noun + Pronoun",
+      "confidence": "high",
+      "aliases": [
+        "대이름씨"
+      ]
+    },
+    {
+      "tag": "NR",
+      "ko": "수사",
+      "category": "체언",
+      "subcategory": "수사",
+      "expansion": "Noun + numeRal",
+      "confidence": "high",
+      "aliases": [
+        "셈씨"
+      ]
+    },
+    {
+      "tag": "VV",
+      "ko": "동사",
+      "category": "용언",
+      "subcategory": "동사",
+      "expansion": "Verb + Verb",
+      "confidence": "high",
+      "aliases": [
+        "움직씨"
+      ]
+    },
+    {
+      "tag": "VA",
+      "ko": "형용사",
+      "category": "용언",
+      "subcategory": "형용사",
+      "expansion": "Verb + Adjective",
+      "confidence": "high",
+      "aliases": [
+        "그림씨"
+      ]
+    },
+    {
+      "tag": "VX",
+      "ko": "보조용언",
+      "category": "용언",
+      "subcategory": "보조용언",
+      "expansion": "Verb + auXiliary",
+      "confidence": "high",
+      "aliases": [
+        "보조 용언",
+        "보조동사",
+        "보조형용사"
+      ]
+    },
+    {
+      "tag": "VCP",
+      "ko": "긍정지정사",
+      "category": "용언",
+      "subcategory": "지정사",
+      "expansion": "Verb + Copula + Positive",
+      "confidence": "high",
+      "aliases": [
+        "긍정 지정사",
+        "이다",
+        "서술격조사"
+      ]
+    },
+    {
+      "tag": "VCN",
+      "ko": "부정지정사",
+      "category": "용언",
+      "subcategory": "지정사",
+      "expansion": "Verb + Copula + Negative",
+      "confidence": "high",
+      "aliases": [
+        "부정 지정사",
+        "아니다"
+      ]
+    },
+    {
+      "tag": "MMA",
+      "ko": "성상 관형사",
+      "category": "수식언",
+      "subcategory": "관형사",
+      "expansion": "Modifier + adnoMinal + Attributive",
+      "confidence": "high",
+      "aliases": [
+        "성상관형사"
+      ]
+    },
+    {
+      "tag": "MMD",
+      "ko": "지시 관형사",
+      "category": "수식언",
+      "subcategory": "관형사",
+      "expansion": "Modifier + adnoMinal + Demonstrative",
+      "confidence": "high",
+      "aliases": [
+        "지시관형사"
+      ]
+    },
+    {
+      "tag": "MMN",
+      "ko": "수 관형사",
+      "category": "수식언",
+      "subcategory": "관형사",
+      "expansion": "Modifier + adnoMinal + Numeral",
+      "confidence": "high",
+      "aliases": [
+        "수관형사"
+      ]
+    },
+    {
+      "tag": "MAG",
+      "ko": "일반부사",
+      "category": "수식언",
+      "subcategory": "부사",
+      "expansion": "Modifier + Adverb + General",
+      "confidence": "high",
+      "aliases": [
+        "일반 부사",
+        "성상부사",
+        "지시부사",
+        "부정부사"
+      ]
+    },
+    {
+      "tag": "MAJ",
+      "ko": "접속부사",
+      "category": "수식언",
+      "subcategory": "부사",
+      "expansion": "Modifier + Adverb + conJunctive",
+      "confidence": "high",
+      "aliases": [
+        "접속 부사"
+      ]
+    },
+    {
+      "tag": "IC",
+      "ko": "감탄사",
+      "category": "독립언",
+      "subcategory": "감탄사",
+      "expansion": "InterjeCtion",
+      "confidence": "medium",
+      "aliases": [
+        "느낌씨"
+      ]
+    },
+    {
+      "tag": "JKS",
+      "ko": "주격조사",
+      "category": "관계언",
+      "subcategory": "격조사",
+      "expansion": "Josa + Kyeok(격) + Subject",
+      "confidence": "high",
+      "aliases": [
+        "주격 조사",
+        "이/가",
+        "께서"
+      ]
+    },
+    {
+      "tag": "JKC",
+      "ko": "보격조사",
+      "category": "관계언",
+      "subcategory": "격조사",
+      "expansion": "Josa + Kyeok + Complement",
+      "confidence": "high",
+      "aliases": [
+        "보격 조사"
+      ]
+    },
+    {
+      "tag": "JKG",
+      "ko": "관형격조사",
+      "category": "관계언",
+      "subcategory": "격조사",
+      "expansion": "Josa + Kyeok + Genitive",
+      "confidence": "high",
+      "aliases": [
+        "관형격 조사",
+        "의"
+      ]
+    },
+    {
+      "tag": "JKO",
+      "ko": "목적격조사",
+      "category": "관계언",
+      "subcategory": "격조사",
+      "expansion": "Josa + Kyeok + Object",
+      "confidence": "high",
+      "aliases": [
+        "목적격 조사",
+        "을/를"
+      ]
+    },
+    {
+      "tag": "JKB",
+      "ko": "부사격조사",
+      "category": "관계언",
+      "subcategory": "격조사",
+      "expansion": "Josa + Kyeok + adverBial",
+      "confidence": "high",
+      "aliases": [
+        "부사격 조사",
+        "에",
+        "에서",
+        "으로"
+      ]
+    },
+    {
+      "tag": "JKV",
+      "ko": "호격조사",
+      "category": "관계언",
+      "subcategory": "격조사",
+      "expansion": "Josa + Kyeok + Vocative",
+      "confidence": "high",
+      "aliases": [
+        "호격 조사",
+        "아/야"
+      ]
+    },
+    {
+      "tag": "JKQ",
+      "ko": "인용격조사",
+      "category": "관계언",
+      "subcategory": "격조사",
+      "expansion": "Josa + Kyeok + Quotative",
+      "confidence": "high",
+      "aliases": [
+        "인용격 조사",
+        "라고",
+        "고",
+        "(이)라"
+      ]
+    },
+    {
+      "tag": "JX",
+      "ko": "보조사",
+      "category": "관계언",
+      "subcategory": "보조사",
+      "expansion": "Josa + auXiliary",
+      "confidence": "high",
+      "aliases": [
+        "보조 조사",
+        "은/는",
+        "도",
+        "만"
+      ]
+    },
+    {
+      "tag": "JC",
+      "ko": "접속조사",
+      "category": "관계언",
+      "subcategory": "접속조사",
+      "expansion": "Josa + Conjunctive",
+      "confidence": "high",
+      "aliases": [
+        "접속 조사",
+        "와/과",
+        "하고"
+      ]
+    },
+    {
+      "tag": "EP",
+      "ko": "선어말어미",
+      "category": "의존형태",
+      "subcategory": "어미",
+      "expansion": "Ending + Pre-final",
+      "confidence": "high",
+      "aliases": [
+        "선어말 어미",
+        "시",
+        "었",
+        "겠"
+      ]
+    },
+    {
+      "tag": "EF",
+      "ko": "종결어미",
+      "category": "의존형태",
+      "subcategory": "어미",
+      "expansion": "Ending + Final",
+      "confidence": "high",
+      "aliases": [
+        "종결 어미",
+        "맺음씨끝"
+      ]
+    },
+    {
+      "tag": "EC",
+      "ko": "연결어미",
+      "category": "의존형태",
+      "subcategory": "어미",
+      "expansion": "Ending + Conjunctive",
+      "confidence": "high",
+      "aliases": [
+        "연결 어미",
+        "이음씨끝"
+      ]
+    },
+    {
+      "tag": "ETN",
+      "ko": "명사형전성어미",
+      "category": "의존형태",
+      "subcategory": "어미",
+      "expansion": "Ending + Transformative + Noun",
+      "confidence": "high",
+      "aliases": [
+        "명사형 전성어미",
+        "음",
+        "기"
+      ]
+    },
+    {
+      "tag": "ETM",
+      "ko": "관형사형전성어미",
+      "category": "의존형태",
+      "subcategory": "어미",
+      "expansion": "Ending + Transformative + adnoMinal",
+      "confidence": "high",
+      "aliases": [
+        "관형사형 전성어미",
+        "관형형전성어미",
+        "은",
+        "는",
+        "을"
+      ]
+    },
+    {
+      "tag": "XPN",
+      "ko": "체언접두사",
+      "category": "의존형태",
+      "subcategory": "접두사",
+      "expansion": "affiX + Prefix + Noun",
+      "confidence": "high",
+      "aliases": [
+        "체언 접두사",
+        "접두사"
+      ]
+    },
+    {
+      "tag": "XSN",
+      "ko": "명사파생접미사",
+      "category": "의존형태",
+      "subcategory": "접미사",
+      "expansion": "affiX + Suffix + Noun",
+      "confidence": "high",
+      "aliases": [
+        "명사 파생 접미사",
+        "적",
+        "화",
+        "성"
+      ]
+    },
+    {
+      "tag": "XSV",
+      "ko": "동사파생접미사",
+      "category": "의존형태",
+      "subcategory": "접미사",
+      "expansion": "affiX + Suffix + Verb",
+      "confidence": "high",
+      "aliases": [
+        "동사 파생 접미사",
+        "하다",
+        "되다"
+      ]
+    },
+    {
+      "tag": "XSA",
+      "ko": "형용사파생접미사",
+      "category": "의존형태",
+      "subcategory": "접미사",
+      "expansion": "affiX + Suffix + Adjective",
+      "confidence": "high",
+      "aliases": [
+        "형용사 파생 접미사",
+        "답다",
+        "스럽다"
+      ]
+    },
+    {
+      "tag": "XR",
+      "ko": "어근",
+      "category": "의존형태",
+      "subcategory": "어근",
+      "expansion": "affiX 계열 + Root",
+      "confidence": "high",
+      "aliases": [
+        "뿌리"
+      ]
+    },
+    {
+      "tag": "SF",
+      "ko": "마침표, 물음표, 느낌표",
+      "category": "기호",
+      "subcategory": "일반 기호",
+      "expansion": "Symbol + sentence-Final",
+      "confidence": "high",
+      "aliases": [
+        "마침표",
+        "물음표",
+        "느낌표",
+        "종결 부호"
+      ]
+    },
+    {
+      "tag": "SP",
+      "ko": "쉼표, 가운뎃점, 콜론, 빗금",
+      "category": "기호",
+      "subcategory": "일반 기호",
+      "expansion": "Symbol + seParator",
+      "confidence": "medium",
+      "aliases": [
+        "쉼표",
+        "가운뎃점",
+        "콜론",
+        "빗금"
+      ]
+    },
+    {
+      "tag": "SS",
+      "ko": "따옴표, 괄호표, 줄표",
+      "category": "기호",
+      "subcategory": "일반 기호",
+      "expansion": "Symbol + String(묶음표) — 추정",
+      "confidence": "low",
+      "aliases": [
+        "따옴표",
+        "괄호",
+        "줄표",
+        "묶음표"
+      ]
+    },
+    {
+      "tag": "SE",
+      "ko": "줄임표",
+      "category": "기호",
+      "subcategory": "일반 기호",
+      "expansion": "Symbol + Ellipsis",
+      "confidence": "high",
+      "aliases": [
+        "줄임표",
+        "말줄임표"
+      ]
+    },
+    {
+      "tag": "SO",
+      "ko": "붙임표(물결)",
+      "category": "기호",
+      "subcategory": "일반 기호",
+      "expansion": "Symbol + Other — 추정",
+      "confidence": "low",
+      "aliases": [
+        "붙임표",
+        "물결표",
+        "하이픈"
+      ]
+    },
+    {
+      "tag": "SW",
+      "ko": "기타 기호",
+      "category": "기호",
+      "subcategory": "일반 기호",
+      "expansion": "Symbol + Word symbol — 추정",
+      "confidence": "low",
+      "aliases": [
+        "기타 기호",
+        "화폐 기호",
+        "수학 기호",
+        "논리 기호"
+      ]
+    },
+    {
+      "tag": "SL",
+      "ko": "외국 문자",
+      "category": "기호",
+      "subcategory": "외국 문자",
+      "expansion": "Symbol + Latin / foreign Language",
+      "confidence": "high",
+      "aliases": [
+        "외국어",
+        "로마자",
+        "알파벳"
+      ],
+      "note": "2019판(v1.1)의 명칭은 '외국어'였으나 2025판에서 '외국 문자'로 변경"
+    },
+    {
+      "tag": "SH",
+      "ko": "한자",
+      "category": "기호",
+      "subcategory": "한자",
+      "expansion": "Symbol + Hanja",
+      "confidence": "high",
+      "aliases": [
+        "한자"
+      ]
+    },
+    {
+      "tag": "SN",
+      "ko": "숫자",
+      "category": "기호",
+      "subcategory": "숫자",
+      "expansion": "Symbol + Number",
+      "confidence": "high",
+      "aliases": [
+        "숫자",
+        "아라비아 숫자"
+      ]
+    },
+    {
+      "tag": "NA",
+      "ko": "분석불능범주",
+      "category": "기타",
+      "subcategory": "분석불능",
+      "expansion": "Not Analyzed",
+      "confidence": "high",
+      "aliases": [
+        "분석 불능 범주",
+        "분석불능"
+      ]
+    },
+    {
+      "tag": "NF",
+      "ko": "명사추정범주",
+      "expansion": "Noun + Fragment(추정)",
+      "confidence": "low",
+      "reason": "원문 정제 단계 도입으로 분석불능 사례가 감소하여 NA로 통합"
+    },
+    {
+      "tag": "NV",
+      "ko": "용언추정범주",
+      "expansion": "Noun-like + Verb(추정)",
+      "confidence": "low",
+      "reason": "원문 정제 단계 도입으로 분석불능 사례가 감소하여 NA로 통합"
+    }
+  ]
+}

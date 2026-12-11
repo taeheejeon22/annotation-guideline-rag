@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "korean-annotation-experiment"
+version = "0.1.0"
+description = "Shared preparation and scoring code for Korean corpus annotation experiments"
+requires-python = ">=3.9"
+dependencies = ["PyYAML==6.0.3", "pandas", "openpyxl", "numpy", "requests"]
+
+# 검색 증거를 만들 때만 필요한 의존성. GPU 추론 경로는 동결된 증거 파일만 읽으므로
+# 기본 의존성에 넣지 않는다.
+# kiwipiepy 와 rank-bm25 는 선택이 아니다. 둘이 없으면 RAG 쪽 Retriever 가 예외를
+# 삼키고 dense-only 로 조용히 퇴화한다(빌드 스크립트가 이를 막고 중단한다).
+[project.optional-dependencies]
+rag = [
+    "sentence-transformers>=3.0",
+    "kiwipiepy>=0.18",
+    "rank-bm25>=0.2.2",
+    "numpy>=1.24",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

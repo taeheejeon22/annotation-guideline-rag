@@ -1,0 +1,434 @@
+[
+  {
+    "task": "morphology",
+    "condition": "Vanilla",
+    "model": "GPT-5.6 Sol",
+    "request_model": "gpt-5.6-sol",
+    "response_model": [
+      "gpt-5.6-sol"
+    ],
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "max_output_tokens": 768,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-11"
+    ]
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-5.6 Sol",
+    "request_model": "gpt-5.6-sol",
+    "response_model": [
+      "gpt-5.6-sol"
+    ],
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "max_output_tokens": 768,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-13"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla",
+    "model": "GPT-5.6 Sol",
+    "request_model": "gpt-5.6-sol",
+    "response_model": [
+      "gpt-5.6-sol"
+    ],
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "max_output_tokens": 768,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-11"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-5.6 Sol",
+    "request_model": "gpt-5.6-sol",
+    "response_model": [
+      "gpt-5.6-sol"
+    ],
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "max_output_tokens": 768,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-11"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla",
+    "model": "GPT-5.6 Sol",
+    "request_model": "gpt-5.6-sol",
+    "response_model": [
+      "gpt-5.6-sol"
+    ],
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "max_output_tokens": 1536,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-21"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-5.6 Sol",
+    "request_model": "gpt-5.6-sol",
+    "response_model": [
+      "gpt-5.6-sol"
+    ],
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "max_output_tokens": 1536,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-21"
+    ]
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-25"
+    ]
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-25"
+    ]
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 2,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 2,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 3,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "morphology",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 3,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-25"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-25"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 2,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 2,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 3,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "dependency",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 3,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-25"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 1,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-10-25"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 2,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 2,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 3,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  },
+  {
+    "task": "ner",
+    "condition": "Vanilla+RAG",
+    "model": "GPT-6 Astra",
+    "request_model": "gpt-6-astra",
+    "response_model": [
+      "gpt-6-astra"
+    ],
+    "reasoning_effort": "low",
+    "temperature": null,
+    "max_output_tokens": 8192,
+    "api": "OpenAI Batch API (Responses)",
+    "repeat": 3,
+    "n_requests": 1250,
+    "response_dates": [
+      "2026-11-15"
+    ]
+  }
+]

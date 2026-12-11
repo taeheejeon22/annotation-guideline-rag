@@ -1,0 +1,1652 @@
+{
+ "PS_NAME": {
+  "section": "6.1.1",
+  "how": "조항 제목",
+  "ko": "인명 및 인물의 별칭 : 실존 인물의 이름, 비실존 인물(신화 및 종교 인 / 물)의 이름, 별칭",
+  "aliases": [],
+  "title": "PS_NAME",
+  "chars": 63,
+  "subtree_chars": 4458,
+  "note": "PERSON(PS) 소분류. 전용 조항 1:1"
+ },
+ "PS_CHARACTER": {
+  "section": "6.1.2",
+  "how": "조항 제목",
+  "ko": "가상 캐릭터의 이름 / - 작품 속 등장인물의 이름",
+  "aliases": [],
+  "title": "PS_CHARACTER",
+  "chars": 37,
+  "subtree_chars": 2790,
+  "note": "PERSON(PS) 소분류. 전용 조항 1:1"
+ },
+ "PS_PET": {
+  "section": "6.1.3",
+  "how": "조항 제목",
+  "ko": "반려동물의 이름",
+  "aliases": [],
+  "title": "PS_PET",
+  "chars": 17,
+  "subtree_chars": 721,
+  "note": "PERSON(PS) 소분류. 전용 조항 1:1"
+ },
+ "FD_SCIENCE": {
+  "section": "6.2.1",
+  "how": "조항 제목",
+  "ko": "과학 관련 학문 분야 및 학파 : 순수과학(자연과학), 기술과학(응용과학)",
+  "aliases": [],
+  "title": "FD_SCIENCE",
+  "chars": 50,
+  "subtree_chars": 2228,
+  "note": "STUDY_FIELD(FD) 소분류. 전용 조항 1:1"
+ },
+ "FD_SOCIAL_SCIENCE": {
+  "section": "6.2.2",
+  "how": "조항 제목",
+  "ko": "사회과학 관련 학문 분야 및 학파 : 인간 사회의 여러 현상을 과학적, / 체계적으로 연구하는 모든 경험 학",
+  "aliases": [],
+  "title": "FD_SOCIAL_SCIENCE",
+  "chars": 70,
+  "subtree_chars": 1072,
+  "note": "STUDY_FIELD(FD) 소분류. 전용 조항 1:1"
+ },
+ "FD_MEDICINE": {
+  "section": "6.2.3",
+  "how": "조항 제목",
+  "ko": "의학 관련 학문 분야 및 학파(분과) : 인간을 질병으로부터 구하고 건강 / 법을 모색하는 학문, 양의학과 ",
+  "aliases": [],
+  "title": "FD_MEDICINE",
+  "chars": 94,
+  "subtree_chars": 2468,
+  "note": "STUDY_FIELD(FD) 소분류. 전용 조항 1:1"
+ },
+ "FD_ART": {
+  "section": "6.2.4",
+  "how": "조항 제목",
+  "ko": "예술 관련 학문 분야 및 학파(유파)",
+  "aliases": [],
+  "title": "FD_ART",
+  "chars": 29,
+  "subtree_chars": 1184,
+  "note": "STUDY_FIELD(FD) 소분류. 전용 조항 1:1"
+ },
+ "FD_HUMANITIES": {
+  "section": "6.2.5",
+  "how": "조항 제목",
+  "ko": "인문학 관련 학문 분야 및 학파 : 인간의 삶, 사고 등 인간의 근원 문제에 관해 탐구하는 학문이나 학파",
+  "aliases": [],
+  "title": "FD_HUMANITIES",
+  "chars": 67,
+  "subtree_chars": 2544,
+  "note": "STUDY_FIELD(FD) 소분류. 전용 조항 1:1"
+ },
+ "FD_OTHERS": {
+  "section": "6.2.6",
+  "how": "조항 제목",
+  "ko": "FD 계열에 속하지 않는 기타 학문 분야 및 학파",
+  "aliases": [],
+  "title": "FD_OTHERS",
+  "chars": 36,
+  "subtree_chars": 300,
+  "note": "STUDY_FIELD(FD) 소분류. 전용 조항 1:1"
+ },
+ "TR_SCIENCE": {
+  "section": "6.3.1",
+  "how": "조항 제목",
+  "ko": "과학 관련 이론/법칙/방식/양식/체계/학설 : 순수과학, 기술과학",
+  "aliases": [],
+  "title": "TR_SCIENCE",
+  "chars": 45,
+  "subtree_chars": 1855,
+  "note": "THEORY(TR) 소분류. 전용 조항 1:1"
+ },
+ "TR_SOCIAL_SCIENCE": {
+  "section": "6.3.2",
+  "how": "조항 제목",
+  "ko": "사회과학 이론/법칙/방법/원리/사상 / - 인류학 및 문화인류학 사상 / - 정치사상",
+  "aliases": [],
+  "title": "TR_SOCIAL_SCIENCE",
+  "chars": 56,
+  "subtree_chars": 1878,
+  "note": "THEORY(TR) 소분류. 전용 조항 1:1"
+ },
+ "TR_MEDICINE": {
+  "section": "6.3.3",
+  "how": "조항 제목",
+  "ko": "의학 요법/처방, 의학 진단법",
+  "aliases": [],
+  "title": "TR_MEDICINE",
+  "chars": 25,
+  "subtree_chars": 1214,
+  "note": "THEORY(TR) 소분류. 전용 조항 1:1"
+ },
+ "TR_ART": {
+  "section": "6.3.4",
+  "how": "조항 제목",
+  "ko": "예술 관련 이론/법칙/방식/양식 / - 예술 사조 / - 촬영/연출 기법",
+  "aliases": [],
+  "title": "TR_ART",
+  "chars": 49,
+  "subtree_chars": 1386,
+  "note": "THEORY(TR) 소분류. 전용 조항 1:1"
+ },
+ "TR_HUMANITIES": {
+  "section": "6.3.5",
+  "how": "조항 제목",
+  "ko": "철학, 언어, 역사, 종교적 이론/사상",
+  "aliases": [],
+  "title": "TR_HUMANITIES",
+  "chars": 30,
+  "subtree_chars": 700,
+  "note": "THEORY(TR) 소분류. 전용 조항 1:1"
+ },
+ "TR_OTHERS": {
+  "section": "6.3.6",
+  "how": "조항 제목",
+  "ko": "TR 계열에 속하지 않는 기타 이론/법칙/원리",
+  "aliases": [],
+  "title": "TR_OTHERS",
+  "chars": 34,
+  "subtree_chars": 266,
+  "note": "THEORY(TR) 소분류. 전용 조항 1:1"
+ },
+ "AF_BUILDING": {
+  "section": "6.4.1",
+  "how": "조항 제목",
+  "ko": "건축물/토목건설물 : 건축, 다리, 댐, 보, 기타 건설물의 이름",
+  "aliases": [],
+  "title": "AF_BUILDING",
+  "chars": 45,
+  "subtree_chars": 4840,
+  "note": "ARTIFACTS(AF) 소분류. 전용 조항 1:1"
+ },
+ "AF_CULTURAL_ASSET": {
+  "section": "6.4.2",
+  "how": "조항 제목",
+  "ko": "건축물, 고분, 사찰 등의 문화재 / - 문화재로 지정되어 있지 않은 조선시대까지 만들어진 절과 무덤 / -",
+  "aliases": [],
+  "title": "AF_CULTURAL_ASSET",
+  "chars": 86,
+  "subtree_chars": 2554,
+  "note": "ARTIFACTS(AF) 소분류. 전용 조항 1:1"
+ },
+ "AF_ROAD": {
+  "section": "6.4.3",
+  "how": "조항 제목",
+  "ko": "도로, 철로, 수로 등 길의 명칭 / - 관광지 거리/골목명",
+  "aliases": [],
+  "title": "AF_ROAD",
+  "chars": 42,
+  "subtree_chars": 2090,
+  "note": "ARTIFACTS(AF) 소분류. 전용 조항 1:1"
+ },
+ "AF_TRANSPORT": {
+  "section": "6.4.4",
+  "how": "조항 제목",
+  "ko": "교통수단/자동차/선박 모델 및 유형 / - 운송수단, 놀이기구",
+  "aliases": [],
+  "title": "AF_TRANSPORT",
+  "chars": 43,
+  "subtree_chars": 1284,
+  "note": "ARTIFACTS(AF) 소분류. 전용 조항 1:1"
+ },
+ "AF_MUSICAL_INSTRUMENT": {
+  "section": "6.4.5",
+  "how": "조항 제목",
+  "ko": "악기 명칭 : 현악기, 관악기, 타악기, 전자악기 / - 적정 술어 : ‘\\~을 연주하다/켜다/타다/치다/불",
+  "aliases": [],
+  "title": "AF_MUSICAL_INSTRUMENT",
+  "chars": 73,
+  "subtree_chars": 1599,
+  "note": "ARTIFACTS(AF) 소분류. 전용 조항 1:1"
+ },
+ "AF_WEAPON": {
+  "section": "6.4.6",
+  "how": "조항 제목",
+  "ko": "무기 명칭 : 도검류, 총포류, 폭탄류, 기타 무기류",
+  "aliases": [],
+  "title": "AF_WEAPON",
+  "chars": 38,
+  "subtree_chars": 978,
+  "note": "ARTIFACTS(AF) 소분류. 전용 조항 1:1"
+ },
+ "AFA_DOCUMENT": {
+  "section": "6.4.7.1",
+  "how": "조항 제목",
+  "ko": "도서, 문학작품, 기타 문서의 명칭",
+  "aliases": [],
+  "title": "AFA_DOCUMENT",
+  "chars": 474,
+  "subtree_chars": 1965,
+  "note": "ARTIFACTS(AF) 세분류. 전용 조항 1:1"
+ },
+ "AFA_PERFORMANCE": {
+  "section": "6.4.7.2",
+  "how": "조항 제목",
+  "ko": "춤/무용 작품명, 연극/공연/가극/뮤지컬 제목",
+  "aliases": [],
+  "title": "AFA_PERFORMANCE",
+  "chars": 980,
+  "subtree_chars": 980,
+  "note": "ARTIFACTS(AF) 세분류. 전용 조항 1:1"
+ },
+ "AFA_VIDEO": {
+  "section": "6.4.7.3",
+  "how": "조항 제목",
+  "ko": "영화 작품명, TV 프로그램 이름, TV/라디오 채널명",
+  "aliases": [],
+  "title": "AFA_VIDEO",
+  "chars": 2051,
+  "subtree_chars": 2051,
+  "note": "ARTIFACTS(AF) 세분류. 전용 조항 1:1"
+ },
+ "AFA_ART_CRAFT": {
+  "section": "6.4.7.4",
+  "how": "조항 제목",
+  "ko": "미술 작품명 : 그림, 조각 등의 제목, 기타 미술품의 제목",
+  "aliases": [],
+  "title": "AFA_ART_CRAFT",
+  "chars": 256,
+  "subtree_chars": 877,
+  "note": "ARTIFACTS(AF) 세분류. 전용 조항 1:1"
+ },
+ "AFA_MUSIC": {
+  "section": "6.4.7.5",
+  "how": "조항 제목",
+  "ko": "음악 작품명 : 노래의 제목, 오페라/뮤직비디오 작품명",
+  "aliases": [],
+  "title": "AFA_MUSIC",
+  "chars": 871,
+  "subtree_chars": 871,
+  "note": "ARTIFACTS(AF) 세분류. 전용 조항 1:1"
+ },
+ "AFW_SERVICE_PRODUCTS": {
+  "section": "6.4.8.1",
+  "how": "조항 제목",
+  "ko": "서비스업의 상품 명칭 : 금융/여행/교육 상품명",
+  "aliases": [],
+  "title": "AFW_SERVICE_PRODUCTS",
+  "chars": 889,
+  "subtree_chars": 889,
+  "note": "ARTIFACTS(AF) 세분류. 전용 조항 1:1"
+ },
+ "AFW_OTHER_PRODUCTS": {
+  "section": "6.4.8.2",
+  "how": "조항 제목",
+  "ko": "식품과 음료를 제외한 기타 공산품의 상품명",
+  "aliases": [],
+  "title": "AFW_OTHER_PRODUCTS",
+  "chars": 1336,
+  "subtree_chars": 4515,
+  "note": "ARTIFACTS(AF) 세분류. 전용 조항 1:1"
+ },
+ "OGG_ECONOMY": {
+  "section": "6.5.1",
+  "how": "조항 제목",
+  "ko": "경제 관련 기관 및 단체 / - 회사 및 기업 / - 브랜드 이름",
+  "aliases": [],
+  "title": "OGG_ECONOMY",
+  "chars": 104,
+  "subtree_chars": 3726,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_EDUCATION": {
+  "section": "6.5.2",
+  "how": "조항 제목",
+  "ko": "교육 기관 및 단체 : 학교, 학원, 훈련소, 평생 교육 기관 / - 학회 이름",
+  "aliases": [],
+  "title": "OGG_EDUCATION",
+  "chars": 53,
+  "subtree_chars": 2226,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_MILITARY": {
+  "section": "6.5.3",
+  "how": "조항 제목",
+  "ko": "군사 기관 및 단체 / - 군사 유형 : 해군, 공군, 육군, 인민군 / - 테러 조직 및 무장 단체",
+  "aliases": [],
+  "title": "OGG_MILITARY",
+  "chars": 65,
+  "subtree_chars": 1659,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_MEDIA": {
+  "section": "6.5.4",
+  "how": "조항 제목",
+  "ko": "미디어 기관 및 단체 / - 방송 관련 회사 및 기업",
+  "aliases": [],
+  "title": "OGG_MEDIA",
+  "chars": 38,
+  "subtree_chars": 1057,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_SPORTS": {
+  "section": "6.5.5",
+  "how": "조항 제목",
+  "ko": "스포츠 기관 및 단체 / - 스포츠 팀 및 구단 이름 / - 스포츠 리그 / - 인터넷게임 팀",
+  "aliases": [],
+  "title": "OGG_SPORTS",
+  "chars": 61,
+  "subtree_chars": 2609,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_ART": {
+  "section": "6.5.6",
+  "how": "조항 제목",
+  "ko": "예술 기관 및 단체 / - 공연장, 전시장, 박물관, 미술관, 극장",
+  "aliases": [],
+  "title": "OGG_ART",
+  "chars": 46,
+  "subtree_chars": 1141,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_MEDICINE": {
+  "section": "6.5.7",
+  "how": "조항 제목",
+  "ko": "의학/의료 기관 및 단체 / - 병원, 약국",
+  "aliases": [],
+  "title": "OGG_MEDICINE",
+  "chars": 33,
+  "subtree_chars": 951,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_RELIGION": {
+  "section": "6.5.8",
+  "how": "조항 제목",
+  "ko": "종교 기관 및 단체 / - 종교 및 종파",
+  "aliases": [],
+  "title": "OGG_RELIGION",
+  "chars": 31,
+  "subtree_chars": 1283,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_SCIENCE": {
+  "section": "6.5.9",
+  "how": "조항 제목",
+  "ko": "과학 기관 및 단체 / - 연구소 및 연구원",
+  "aliases": [],
+  "title": "OGG_SCIENCE",
+  "chars": 33,
+  "subtree_chars": 821,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_LIBRARY": {
+  "section": "6.5.10",
+  "how": "조항 제목",
+  "ko": "도서관 / - 도서관 관련 기관 및 단체",
+  "aliases": [],
+  "title": "OGG_LIBRARY",
+  "chars": 31,
+  "subtree_chars": 710,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_LAW": {
+  "section": "6.5.11",
+  "how": "조항 제목",
+  "ko": "법률 기관 및 단체",
+  "aliases": [],
+  "title": "OGG_LAW",
+  "chars": 19,
+  "subtree_chars": 981,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_POLITICS": {
+  "section": "6.5.12",
+  "how": "조항 제목",
+  "ko": "정부 및 행정 기관 / - 공공기관, 정치 기관",
+  "aliases": [],
+  "title": "OGG_POLITICS",
+  "chars": 35,
+  "subtree_chars": 4502,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_FOOD": {
+  "section": "6.5.13",
+  "how": "조항 제목",
+  "ko": "음식 관련 업체 및 회사",
+  "aliases": [],
+  "title": "OGG_FOOD",
+  "chars": 22,
+  "subtree_chars": 825,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_HOTEL": {
+  "section": "6.5.14",
+  "how": "조항 제목",
+  "ko": "숙박 관련 업체 및 회사 / - 호텔, 모텔, 민박, 펜션, 콘도, 리조트, 산장",
+  "aliases": [],
+  "title": "OGG_HOTEL",
+  "chars": 54,
+  "subtree_chars": 1194,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "OGG_OTHERS": {
+  "section": "6.5.15",
+  "how": "조항 제목",
+  "ko": "OGG 계열에 속하지 않는 기타 기관 및 단체",
+  "aliases": [],
+  "title": "OGG_OTHERS",
+  "chars": 34,
+  "subtree_chars": 1071,
+  "note": "ORGANIZATION(OG) 소분류. 전용 조항 1:1"
+ },
+ "LCP_COUNTRY": {
+  "section": "6.6.1",
+  "how": "조항 제목",
+  "ko": "국가명 및 왕국의 명칭 / - 고대 국가명",
+  "aliases": [],
+  "title": "LCP_COUNTRY",
+  "chars": 32,
+  "subtree_chars": 2586,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCP_PROVINCE": {
+  "section": "6.6.2",
+  "how": "조항 제목",
+  "ko": "도, 도에 해당하는 외국의 지역명(주, 성) / - 특별자치구역이나 대도시권 / - 지방/지역명",
+  "aliases": [],
+  "title": "LCP_PROVINCE",
+  "chars": 62,
+  "subtree_chars": 2198,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCP_COUNTY": {
+  "section": "6.6.3",
+  "how": "조항 제목",
+  "ko": "군, 구, 동, 면, 읍, 리 등과 같은 세부 행정구역명 / - 이에 해당하는 외국의 지역명",
+  "aliases": [],
+  "title": "LCP_COUNTY",
+  "chars": 60,
+  "subtree_chars": 4086,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCP_CITY": {
+  "section": "6.6.4",
+  "how": "조항 제목",
+  "ko": "국가의 수도를 제외한 도시명",
+  "aliases": [],
+  "title": "LCP_CITY",
+  "chars": 24,
+  "subtree_chars": 1484,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCP_CAPITALCITY": {
+  "section": "6.6.5",
+  "how": "조항 제목",
+  "ko": "수도명",
+  "aliases": [],
+  "title": "LCP_CAPITALCITY",
+  "chars": 12,
+  "subtree_chars": 852,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCG_RIVER": {
+  "section": "6.6.6",
+  "how": "조항 제목",
+  "ko": "강, 호수/육수의 이름",
+  "aliases": [],
+  "title": "LCG_RIVER",
+  "chars": 21,
+  "subtree_chars": 1261,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCG_OCEAN": {
+  "section": "6.6.7",
+  "how": "조항 제목",
+  "ko": "해양, 바다, 해역의 명칭",
+  "aliases": [],
+  "title": "LCG_OCEAN",
+  "chars": 23,
+  "subtree_chars": 702,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCG_BAY": {
+  "section": "6.6.8",
+  "how": "조항 제목",
+  "ko": "반도, 곶, 만, 피오르의 명칭",
+  "aliases": [],
+  "title": "LCG_BAY",
+  "chars": 26,
+  "subtree_chars": 781,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCG_MOUNTAIN": {
+  "section": "6.6.9",
+  "how": "조항 제목",
+  "ko": "산/산맥, 능선, 광산, 봉(우리)/령, 고개/재의 명칭",
+  "aliases": [],
+  "title": "LCG_MOUNTAIN",
+  "chars": 40,
+  "subtree_chars": 902,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCG_ISLAND": {
+  "section": "6.6.10",
+  "how": "조항 제목",
+  "ko": "섬, 제도, 환초/산호섬의 명칭",
+  "aliases": [],
+  "title": "LCG_ISLAND",
+  "chars": 26,
+  "subtree_chars": 990,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LCG_CONTINENT": {
+  "section": "6.6.11",
+  "how": "조항 제목",
+  "ko": "대륙 및 대륙의 일부분의 명칭",
+  "aliases": [],
+  "title": "LCG_CONTINENT",
+  "chars": 25,
+  "subtree_chars": 1227,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LC_SPACE": {
+  "section": "6.6.12",
+  "how": "조항 제목",
+  "ko": "항성, 행성의 명칭 / - 위성/유성 및 혜성의 명칭 / - 별자리, 성운, 달의 명칭",
+  "aliases": [],
+  "title": "LC_SPACE",
+  "chars": 57,
+  "subtree_chars": 1297,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "LC_OTHERS": {
+  "section": "6.6.13",
+  "how": "조항 제목",
+  "ko": "LC 계열의 세부 유형에 속하지 않는 기타 장소의 명칭",
+  "aliases": [],
+  "title": "LC_OTHERS",
+  "chars": 39,
+  "subtree_chars": 12132,
+  "note": "LOCATION(LC) 소분류. 전용 조항 1:1"
+ },
+ "CV_CULTURE": {
+  "section": "6.7.1",
+  "how": "조항 제목",
+  "ko": "문명, 문화 / - 혁명/사회 변혁",
+  "aliases": [],
+  "title": "CV_CULTURE",
+  "chars": 28,
+  "subtree_chars": 1309,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_TRIBE": {
+  "section": "6.7.2",
+  "how": "조항 제목",
+  "ko": "고인류 학명 / - 민족/종족/인종 명칭 / - 국가를 구성하는 국민의 지칭",
+  "aliases": [],
+  "title": "CV_TRIBE",
+  "chars": 51,
+  "subtree_chars": 1040,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_LANGUAGE": {
+  "section": "6.7.3",
+  "how": "조항 제목",
+  "ko": "언어 명칭",
+  "aliases": [],
+  "title": "CV_LANGUAGE",
+  "chars": 14,
+  "subtree_chars": 1818,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_POLICY": {
+  "section": "6.7.4",
+  "how": "조항 제목",
+  "ko": "제도 및 정책의 명칭",
+  "aliases": [],
+  "title": "CV_POLICY",
+  "chars": 20,
+  "subtree_chars": 1142,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_LAW": {
+  "section": "6.7.5",
+  "how": "조항 제목",
+  "ko": "법/법률 명칭 / - 감사 활동, 특정 처분이나 원칙을 나타내는 법률 용어 / - 법적 권리, 범죄 명칭, ",
+  "aliases": [],
+  "title": "CV_LAW",
+  "chars": 93,
+  "subtree_chars": 4426,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_CURRENCY": {
+  "section": "6.7.6",
+  "how": "조항 제목",
+  "ko": "통화 명칭",
+  "aliases": [],
+  "title": "CV_CURRENCY",
+  "chars": 14,
+  "subtree_chars": 604,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_TAX": {
+  "section": "6.7.7",
+  "how": "조항 제목",
+  "ko": "조세 명칭",
+  "aliases": [],
+  "title": "CV_TAX",
+  "chars": 14,
+  "subtree_chars": 446,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_FUNDS": {
+  "section": "6.7.8",
+  "how": "조항 제목",
+  "ko": "연금, 기금, 자금, 펀드 명칭",
+  "aliases": [],
+  "title": "CV_FUNDS",
+  "chars": 26,
+  "subtree_chars": 943,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_ART": {
+  "section": "6.7.9",
+  "how": "조항 제목",
+  "ko": "예술의 분류, 종류 : 문예, 음악, 미술, 춤, 영화, 드라마의 종류",
+  "aliases": [],
+  "title": "CV_ART",
+  "chars": 48,
+  "subtree_chars": 2202,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_SPORTS": {
+  "section": "6.7.10",
+  "how": "조항 제목",
+  "ko": "스포츠/레포츠/레저 명칭 및 종목 / - 정식 스포츠에 해당하는 게임 종목 / - 전통놀이/민속놀이의 종류",
+  "aliases": [],
+  "title": "CV_SPORTS",
+  "chars": 68,
+  "subtree_chars": 1261,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_SPORTS_POSITION": {
+  "section": "6.7.11",
+  "how": "조항 제목",
+  "ko": "스포츠 포지션",
+  "aliases": [],
+  "title": "CV_SPORTS_POSITION",
+  "chars": 16,
+  "subtree_chars": 708,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_SPORTS_INST": {
+  "section": "6.7.12",
+  "how": "조항 제목",
+  "ko": "스포츠/레포츠/레저의 용품/도구 명칭",
+  "aliases": [],
+  "title": "CV_SPORTS_INST",
+  "chars": 29,
+  "subtree_chars": 1018,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_PRIZE": {
+  "section": "6.7.13",
+  "how": "조항 제목",
+  "ko": "상, 훈장 명칭",
+  "aliases": [],
+  "title": "CV_PRIZE",
+  "chars": 17,
+  "subtree_chars": 608,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_RELATION": {
+  "section": "6.7.14",
+  "how": "조항 제목",
+  "ko": "가족/친족의 구성원 / - 가족/친족 관계를 지칭하는 명사",
+  "aliases": [],
+  "title": "CV_RELATION",
+  "chars": 41,
+  "subtree_chars": 1880,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_OCCUPATION": {
+  "section": "6.7.15",
+  "how": "조항 제목",
+  "ko": "직업 명칭 / - 적정 술어 : ‘\\~으로 일하다, \\~을 해서 먹고 살다, \\~을 해서 생계를 유지하다’ ",
+  "aliases": [],
+  "title": "CV_OCCUPATION",
+  "chars": 70,
+  "subtree_chars": 2935,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_POSITION": {
+  "section": "6.7.16",
+  "how": "조항 제목",
+  "ko": "공무원/군인/교수의 직위/직책/직급 / - 직장/학교/고대 국가에서의 직위/직책/직급",
+  "aliases": [],
+  "title": "CV_POSITION",
+  "chars": 56,
+  "subtree_chars": 4216,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_FOOD": {
+  "section": "6.7.17",
+  "how": "조항 제목",
+  "ko": "요리의 유형 : 국, 밥, 국수, 안주 / - 요리명, 식품명 / - 식재료",
+  "aliases": [],
+  "title": "CV_FOOD",
+  "chars": 51,
+  "subtree_chars": 2237,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_DRINK": {
+  "section": "6.7.18",
+  "how": "조항 제목",
+  "ko": "음료/주류의 하위 부류 / - 음료/주류명",
+  "aliases": [],
+  "title": "CV_DRINK",
+  "chars": 32,
+  "subtree_chars": 1451,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_FOOD_STYLE": {
+  "section": "6.7.19",
+  "how": "조항 제목",
+  "ko": "음식 유형",
+  "aliases": [],
+  "title": "CV_FOOD_STYLE",
+  "chars": 14,
+  "subtree_chars": 734,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_CLOTHING": {
+  "section": "6.7.20",
+  "how": "조항 제목",
+  "ko": "섬유/의복의 명칭 / - 의복의 유형, 모자, 가방, 양말, 신발의 하위 유형",
+  "aliases": [],
+  "title": "CV_CLOTHING",
+  "chars": 52,
+  "subtree_chars": 2554,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "CV_BUILDING_TYPE": {
+  "section": "6.7.21",
+  "how": "조항 제목",
+  "ko": "건축 양식 명칭",
+  "aliases": [],
+  "title": "CV_BUILDING_TYPE",
+  "chars": 17,
+  "subtree_chars": 395,
+  "note": "CIVILIZATION(CV) 소분류. 전용 조항 1:1"
+ },
+ "DT_DURATION": {
+  "section": "6.8.1",
+  "how": "조항 제목",
+  "ko": "기간",
+  "aliases": [],
+  "title": "DT_DURATION",
+  "chars": 11,
+  "subtree_chars": 5586,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_DAY": {
+  "section": "6.8.2",
+  "how": "조항 제목",
+  "ko": "특정 날짜 및 절기 / - 기념일(법정 기념일과 같이 특정 날짜를 알 수 있는 기념일) / - 평일, 공휴일",
+  "aliases": [],
+  "title": "DT_DAY",
+  "chars": 84,
+  "subtree_chars": 1953,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_WEEK": {
+  "section": "6.8.3",
+  "how": "조항 제목",
+  "ko": "주(週)",
+  "aliases": [],
+  "title": "DT_WEEK",
+  "chars": 13,
+  "subtree_chars": 1114,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_MONTH": {
+  "section": "6.8.4",
+  "how": "조항 제목",
+  "ko": "월(月)",
+  "aliases": [],
+  "title": "DT_MONTH",
+  "chars": 13,
+  "subtree_chars": 1725,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_YEAR": {
+  "section": "6.8.5",
+  "how": "조항 제목",
+  "ko": "년(年)",
+  "aliases": [],
+  "title": "DT_YEAR",
+  "chars": 13,
+  "subtree_chars": 2097,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_SEASON": {
+  "section": "6.8.6",
+  "how": "조항 제목",
+  "ko": "계절",
+  "aliases": [],
+  "title": "DT_SEASON",
+  "chars": 11,
+  "subtree_chars": 428,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_GEOAGE": {
+  "section": "6.8.7",
+  "how": "조항 제목",
+  "ko": "지질시대",
+  "aliases": [],
+  "title": "DT_GEOAGE",
+  "chars": 13,
+  "subtree_chars": 650,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_DYNASTY": {
+  "section": "6.8.8",
+  "how": "조항 제목",
+  "ko": "왕조시대 / - 역사적 시대",
+  "aliases": [],
+  "title": "DT_DYNASTY",
+  "chars": 24,
+  "subtree_chars": 1158,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "DT_OTHERS": {
+  "section": "6.8.9",
+  "how": "조항 제목",
+  "ko": "DT 계열의 세부 유형에 속하지 않는 기타 날짜 표현",
+  "aliases": [],
+  "title": "DT_OTHERS",
+  "chars": 38,
+  "subtree_chars": 3147,
+  "note": "DATE(DT) 소분류. 전용 조항 1:1"
+ },
+ "TI_DURATION": {
+  "section": "6.9.1",
+  "how": "조항 제목",
+  "ko": "기간",
+  "aliases": [],
+  "title": "TI_DURATION",
+  "chars": 11,
+  "subtree_chars": 2282,
+  "note": "TIME(TI) 소분류. 전용 조항 1:1"
+ },
+ "TI_HOUR": {
+  "section": "6.9.2",
+  "how": "조항 제목",
+  "ko": "시간 및 시각 : 시간의 어느 한 시점, 하루의 24분의 1이 되는 동안을 / 세는 단위",
+  "aliases": [],
+  "title": "TI_HOUR",
+  "chars": 58,
+  "subtree_chars": 883,
+  "note": "TIME(TI) 소분류. 전용 조항 1:1"
+ },
+ "TI_MINUTE": {
+  "section": "6.9.3",
+  "how": "조항 제목",
+  "ko": "분, 반 : 한 시간의 60분의 1이 되는 동안을 세는 단위",
+  "aliases": [],
+  "title": "TI_MINUTE",
+  "chars": 42,
+  "subtree_chars": 771,
+  "note": "TIME(TI) 소분류. 전용 조항 1:1"
+ },
+ "TI_SECOND": {
+  "section": "6.9.4",
+  "how": "조항 제목",
+  "ko": "초 : 한 시간의 3,600분의 1이 되는 동안을 세는 단위",
+  "aliases": [],
+  "title": "TI_SECOND",
+  "chars": 42,
+  "subtree_chars": 821,
+  "note": "TIME(TI) 소분류. 전용 조항 1:1"
+ },
+ "TI_OTHERS": {
+  "section": "6.9.5",
+  "how": "조항 제목",
+  "ko": "TI 계열의 세부 유형에 속하지 않는 기타 시간",
+  "aliases": [],
+  "title": "TI_OTHERS",
+  "chars": 35,
+  "subtree_chars": 1137,
+  "note": "TIME(TI) 소분류. 전용 조항 1:1"
+ },
+ "QT_AGE": {
+  "section": "6.10.1",
+  "how": "조항 제목",
+  "ko": "사람이나 동ㆍ식물 등이 태어나 살아온 햇수(연령), 개월수(월령), 주일수 / [(생후) n주], 일수[(생",
+  "aliases": [],
+  "title": "QT_AGE",
+  "chars": 75,
+  "subtree_chars": 2254,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_SIZE": {
+  "section": "6.10.2",
+  "how": "조항 제목",
+  "ko": "넓이, 면적 : 일정한 평면에 걸쳐 있는 공간이나 범위의 크기",
+  "aliases": [],
+  "title": "QT_SIZE",
+  "chars": 43,
+  "subtree_chars": 850,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_LENGTH": {
+  "section": "6.10.3",
+  "how": "조항 제목",
+  "ko": "길이,거리,높이, 두께 : 한쪽 끝에서 다른 쪽 끝까지의 거리",
+  "aliases": [],
+  "title": "QT_LENGTH",
+  "chars": 43,
+  "subtree_chars": 1442,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_COUNT": {
+  "section": "6.10.4",
+  "how": "조항 제목",
+  "ko": "수량, 빈도 : 사물의 수량이나 빈도 등을 세는 표현",
+  "aliases": [],
+  "title": "QT_COUNT",
+  "chars": 38,
+  "subtree_chars": 3429,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_MAN_COUNT": {
+  "section": "6.10.5",
+  "how": "조항 제목",
+  "ko": "인원수 : 사람의 수를 세는 표현",
+  "aliases": [],
+  "title": "QT_MAN_COUNT",
+  "chars": 27,
+  "subtree_chars": 1090,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_WEIGHT": {
+  "section": "6.10.6",
+  "how": "조항 제목",
+  "ko": "무게 : 사물의 무거운 정도를 나타내는 표현",
+  "aliases": [],
+  "title": "QT_WEIGHT",
+  "chars": 33,
+  "subtree_chars": 533,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_PERCENTAGE": {
+  "section": "6.10.7",
+  "how": "조항 제목",
+  "ko": "백분율, 비율, 농도 : 비율과 관련된 표현",
+  "aliases": [],
+  "title": "QT_PERCENTAGE",
+  "chars": 33,
+  "subtree_chars": 1307,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_SPEED": {
+  "section": "6.10.8",
+  "how": "조항 제목",
+  "ko": "속도",
+  "aliases": [],
+  "title": "QT_SPEED",
+  "chars": 11,
+  "subtree_chars": 625,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_TEMPERATURE": {
+  "section": "6.10.9",
+  "how": "조항 제목",
+  "ko": "온도, 기온, 수온 : 뜨거움과 차가움의 정도를 나타내는 표현",
+  "aliases": [],
+  "title": "QT_TEMPERATURE",
+  "chars": 43,
+  "subtree_chars": 680,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_VOLUME": {
+  "section": "6.10.10",
+  "how": "조항 제목",
+  "ko": "부피, 용량, 용적 : 물체나 물질이 공간에서 차지하는 크기",
+  "aliases": [],
+  "title": "QT_VOLUME",
+  "chars": 42,
+  "subtree_chars": 1245,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_ORDER": {
+  "section": "6.10.11",
+  "how": "조항 제목",
+  "ko": "순서, 순차, 등급",
+  "aliases": [],
+  "title": "QT_ORDER",
+  "chars": 19,
+  "subtree_chars": 6632,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_PRICE": {
+  "section": "6.10.12",
+  "how": "조항 제목",
+  "ko": "값, 가격, 금액 : 어떤 대상에 일정하게 매겨진 액수",
+  "aliases": [],
+  "title": "QT_PRICE",
+  "chars": 39,
+  "subtree_chars": 484,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_PHONE": {
+  "section": "6.10.13",
+  "how": "조항 제목",
+  "ko": "전화번호",
+  "aliases": [],
+  "title": "QT_PHONE",
+  "chars": 13,
+  "subtree_chars": 746,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_SPORTS": {
+  "section": "6.10.14",
+  "how": "조항 제목",
+  "ko": "스포츠 관련 수량 표현",
+  "aliases": [],
+  "title": "QT_SPORTS",
+  "chars": 21,
+  "subtree_chars": 2419,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_CHANNEL": {
+  "section": "6.10.15",
+  "how": "조항 제목",
+  "ko": "텔레비전ㆍ라디오ㆍ무선 통신 따위의 주파수, 채널 번호",
+  "aliases": [],
+  "title": "QT_CHANNEL",
+  "chars": 38,
+  "subtree_chars": 784,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_ALBUM": {
+  "section": "6.10.16",
+  "how": "조항 제목",
+  "ko": "노래 또는 연주곡 따위의 음반과 관련된 순차 표현",
+  "aliases": [],
+  "title": "QT_ALBUM",
+  "chars": 29,
+  "subtree_chars": 556,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_ADDRESS": {
+  "section": "6.10.17",
+  "how": "조항 제목",
+  "ko": "주소 관련 숫자 표현",
+  "aliases": [],
+  "title": "QT_ADDRESS",
+  "chars": 20,
+  "subtree_chars": 1686,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "QT_OTHERS": {
+  "section": "6.10.18",
+  "how": "조항 제목",
+  "ko": "QT 계열의 세부 유형에 속하지 않는 기타 수량 표현",
+  "aliases": [],
+  "title": "QT_OTHERS",
+  "chars": 38,
+  "subtree_chars": 3214,
+  "note": "QUANTITY(QT) 소분류. 전용 조항 1:1"
+ },
+ "EV_ACTIVITY": {
+  "section": "6.11.1",
+  "how": "조항 제목",
+  "ko": "사회운동 및 선언 명칭",
+  "aliases": [],
+  "title": "EV_ACTIVITY",
+  "chars": 21,
+  "subtree_chars": 891,
+  "note": "EVENT(EV) 소분류. 전용 조항 1:1"
+ },
+ "EV_WAR_REVOLUTION": {
+  "section": "6.11.2",
+  "how": "조항 제목",
+  "ko": "전쟁, 전투/작전, 반란/혁명/정변 명칭",
+  "aliases": [],
+  "title": "EV_WAR_REVOLUTION",
+  "chars": 31,
+  "subtree_chars": 1415,
+  "note": "EVENT(EV) 소분류. 전용 조항 1:1"
+ },
+ "EV_SPORTS": {
+  "section": "6.11.3",
+  "how": "조항 제목",
+  "ko": "스포츠/레저 관련 행사 명칭 / - e 스포츠 행사 명칭",
+  "aliases": [],
+  "title": "EV_SPORTS",
+  "chars": 40,
+  "subtree_chars": 3314,
+  "note": "EVENT(EV) 소분류. 전용 조항 1:1"
+ },
+ "EV_FESTIVAL": {
+  "section": "6.11.4",
+  "how": "조항 제목",
+  "ko": "축제, 영화제, 콘서트, 박람회/엑스포, 행사 명칭 / - 축제 및 행사의 보통명사",
+  "aliases": [],
+  "title": "EV_FESTIVAL",
+  "chars": 55,
+  "subtree_chars": 1673,
+  "note": "EVENT(EV) 소분류. 전용 조항 1:1"
+ },
+ "EV_OTHERS": {
+  "section": "6.11.5",
+  "how": "조항 제목",
+  "ko": "EV 계열의 세부 유형에 속하지 않는 기타 행사 : 사건/사고, 캠페인, 회의, 학술대회, 경진대회, 전시회",
+  "aliases": [],
+  "title": "EV_OTHERS",
+  "chars": 71,
+  "subtree_chars": 4327,
+  "note": "EVENT(EV) 소분류. 전용 조항 1:1"
+ },
+ "AM_INSECT": {
+  "section": "6.12.1",
+  "how": "조항 제목",
+  "ko": "곤충 명칭",
+  "aliases": [],
+  "title": "AM_INSECT",
+  "chars": 14,
+  "subtree_chars": 532,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_BIRD": {
+  "section": "6.12.2",
+  "how": "조항 제목",
+  "ko": "조류 명칭 / - 조류의 하위 유형",
+  "aliases": [],
+  "title": "AM_BIRD",
+  "chars": 28,
+  "subtree_chars": 748,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_FISH": {
+  "section": "6.12.3",
+  "how": "조항 제목",
+  "ko": "어류 명칭 / - 어류의 하위 유형",
+  "aliases": [],
+  "title": "AM_FISH",
+  "chars": 28,
+  "subtree_chars": 885,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_MAMMALIA": {
+  "section": "6.12.4",
+  "how": "조항 제목",
+  "ko": "포유류 명칭",
+  "aliases": [],
+  "title": "AM_MAMMALIA",
+  "chars": 15,
+  "subtree_chars": 913,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_AMPHIBIA": {
+  "section": "6.12.5",
+  "how": "조항 제목",
+  "ko": "양서류 명칭",
+  "aliases": [],
+  "title": "AM_AMPHIBIA",
+  "chars": 15,
+  "subtree_chars": 366,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_REPTILIA": {
+  "section": "6.12.6",
+  "how": "조항 제목",
+  "ko": "파충류 명칭",
+  "aliases": [],
+  "title": "AM_REPTILIA",
+  "chars": 15,
+  "subtree_chars": 411,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_TYPE": {
+  "section": "6.12.7",
+  "how": "조항 제목",
+  "ko": "동물 분류 명칭",
+  "aliases": [],
+  "title": "AM_TYPE",
+  "chars": 17,
+  "subtree_chars": 503,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_PART": {
+  "section": "6.12.8",
+  "how": "조항 제목",
+  "ko": "동물이나 사람 몸의 한 부분(신체 부위) 명칭",
+  "aliases": [],
+  "title": "AM_PART",
+  "chars": 34,
+  "subtree_chars": 1599,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "AM_OTHERS": {
+  "section": "6.12.9",
+  "how": "조항 제목",
+  "ko": "AM 계열의 세부 유형에 속하지 않는 기타 동물 명칭",
+  "aliases": [],
+  "title": "AM_OTHERS",
+  "chars": 38,
+  "subtree_chars": 1267,
+  "note": "ANIMAL(AM) 소분류. 전용 조항 1:1"
+ },
+ "PT_FRUIT": {
+  "section": "6.13.1",
+  "how": "조항 제목",
+  "ko": "과일, 식물의 열매/씨앗",
+  "aliases": [],
+  "title": "PT_FRUIT",
+  "chars": 22,
+  "subtree_chars": 1476,
+  "note": "PLANT(PT) 소분류. 전용 조항 1:1"
+ },
+ "PT_FLOWER": {
+  "section": "6.13.2",
+  "how": "조항 제목",
+  "ko": "꽃 이름",
+  "aliases": [],
+  "title": "PT_FLOWER",
+  "chars": 13,
+  "subtree_chars": 964,
+  "note": "PLANT(PT) 소분류. 전용 조항 1:1"
+ },
+ "PT_TREE": {
+  "section": "6.13.3",
+  "how": "조항 제목",
+  "ko": "나무 이름",
+  "aliases": [],
+  "title": "PT_TREE",
+  "chars": 14,
+  "subtree_chars": 1004,
+  "note": "PLANT(PT) 소분류. 전용 조항 1:1"
+ },
+ "PT_GRASS": {
+  "section": "6.13.4",
+  "how": "조항 제목",
+  "ko": "풀 이름",
+  "aliases": [],
+  "title": "PT_GRASS",
+  "chars": 13,
+  "subtree_chars": 1155,
+  "note": "PLANT(PT) 소분류. 전용 조항 1:1"
+ },
+ "PT_TYPE": {
+  "section": "6.13.5",
+  "how": "조항 제목",
+  "ko": "식물 분류 명칭",
+  "aliases": [],
+  "title": "PT_TYPE",
+  "chars": 17,
+  "subtree_chars": 617,
+  "note": "PLANT(PT) 소분류. 전용 조항 1:1"
+ },
+ "PT_PART": {
+  "section": "6.13.6",
+  "how": "조항 제목",
+  "ko": "식물의 조직, 부분의 명칭",
+  "aliases": [],
+  "title": "PT_PART",
+  "chars": 23,
+  "subtree_chars": 734,
+  "note": "PLANT(PT) 소분류. 전용 조항 1:1"
+ },
+ "PT_OTHERS": {
+  "section": "6.13.7",
+  "how": "조항 제목",
+  "ko": "PT 계열의 세부 유형에 속하지 않는 기타 식물 명칭",
+  "aliases": [],
+  "title": "PT_OTHERS",
+  "chars": 38,
+  "subtree_chars": 653,
+  "note": "PLANT(PT) 소분류. 전용 조항 1:1"
+ },
+ "MT_ELEMENT": {
+  "section": "6.14.1",
+  "how": "조항 제목",
+  "ko": "원소명 / - 준금속 원소명",
+  "aliases": [],
+  "title": "MT_ELEMENT",
+  "chars": 24,
+  "subtree_chars": 1668,
+  "note": "MATERIAL(MT) 소분류. 전용 조항 1:1"
+ },
+ "MT_METAL": {
+  "section": "6.14.2",
+  "how": "조항 제목",
+  "ko": "금속물 명칭",
+  "aliases": [],
+  "title": "MT_METAL",
+  "chars": 15,
+  "subtree_chars": 999,
+  "note": "MATERIAL(MT) 소분류. 전용 조항 1:1"
+ },
+ "MT_ROCK": {
+  "section": "6.14.3",
+  "how": "조항 제목",
+  "ko": "암석류/보석류/광석류 명칭",
+  "aliases": [],
+  "title": "MT_ROCK",
+  "chars": 23,
+  "subtree_chars": 927,
+  "note": "MATERIAL(MT) 소분류. 전용 조항 1:1"
+ },
+ "MT_CHEMICAL": {
+  "section": "6.14.4",
+  "how": "조항 제목",
+  "ko": "화학 물질 명칭",
+  "aliases": [],
+  "title": "MT_CHEMICAL",
+  "chars": 17,
+  "subtree_chars": 2164,
+  "note": "MATERIAL(MT) 소분류. 전용 조항 1:1"
+ },
+ "TM_COLOR": {
+  "section": "6.15.1",
+  "how": "조항 제목",
+  "ko": "색 및 빛의 이름",
+  "aliases": [],
+  "title": "TM_COLOR",
+  "chars": 18,
+  "subtree_chars": 2412,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TM_DIRECTION": {
+  "section": "6.15.2",
+  "how": "조항 제목",
+  "ko": "방위, 방향 / - 기타 방향 표현",
+  "aliases": [],
+  "title": "TM_DIRECTION",
+  "chars": 28,
+  "subtree_chars": 1537,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TM_CLIMATE": {
+  "section": "6.15.3",
+  "how": "조항 제목",
+  "ko": "기후 분류 명칭",
+  "aliases": [],
+  "title": "TM_CLIMATE",
+  "chars": 17,
+  "subtree_chars": 896,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TM_SHAPE": {
+  "section": "6.15.4",
+  "how": "조항 제목",
+  "ko": "모양의 유형 : 형태, 무늬",
+  "aliases": [],
+  "title": "TM_SHAPE",
+  "chars": 24,
+  "subtree_chars": 1082,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TM_CELL_TISSUE_ORGAN": {
+  "section": "6.15.5",
+  "how": "조항 제목",
+  "ko": "세포 명칭 / - (인체 내의) 장기, 기관 및 조직 명칭(외부에서 보이지 않는 조직이나 기 / 관)",
+  "aliases": [],
+  "title": "TM_CELL_TISSUE_ORGAN",
+  "chars": 65,
+  "subtree_chars": 2605,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMM_DISEASE": {
+  "section": "6.15.6",
+  "how": "조항 제목",
+  "ko": "증상 및 질환",
+  "aliases": [],
+  "title": "TMM_DISEASE",
+  "chars": 16,
+  "subtree_chars": 2108,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMM_DRUG": {
+  "section": "6.15.7",
+  "how": "조항 제목",
+  "ko": "약 및 의약품명 : 외용약, 내복약, 기타 의약품",
+  "aliases": [],
+  "title": "TMM_DRUG",
+  "chars": 36,
+  "subtree_chars": 2015,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMI_HW": {
+  "section": "6.15.8",
+  "how": "조항 제목",
+  "ko": "IT 하드웨어 명칭 및 용어 / - 전자제품 / - 장치명, 장치를 구성하는 부품 / - 로봇",
+  "aliases": [],
+  "title": "TMI_HW",
+  "chars": 61,
+  "subtree_chars": 2749,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMI_SW": {
+  "section": "6.15.9",
+  "how": "조항 제목",
+  "ko": "IT 소프트웨어 용어 / - 기타 소프트웨어 용어",
+  "aliases": [],
+  "title": "TMI_SW",
+  "chars": 36,
+  "subtree_chars": 1745,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMI_SITE": {
+  "section": "6.15.10",
+  "how": "조항 제목",
+  "ko": "URL 주소",
+  "aliases": [],
+  "title": "TMI_SITE",
+  "chars": 15,
+  "subtree_chars": 843,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMI_EMAIL": {
+  "section": "6.15.11",
+  "how": "조항 제목",
+  "ko": "이메일 주소",
+  "aliases": [],
+  "title": "TMI_EMAIL",
+  "chars": 15,
+  "subtree_chars": 163,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMI_MODEL": {
+  "section": "6.15.12",
+  "how": "조항 제목",
+  "ko": "각종 제품의 세부 모델명, 모델일련번호 / - 예) LM1000-2CX",
+  "aliases": [],
+  "title": "TMI_MODEL",
+  "chars": 48,
+  "subtree_chars": 630,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMI_SERVICE": {
+  "section": "6.15.13",
+  "how": "조항 제목",
+  "ko": "IT 서비스 용어",
+  "aliases": [],
+  "title": "TMI_SERVICE",
+  "chars": 18,
+  "subtree_chars": 1572,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMI_PROJECT": {
+  "section": "6.15.14",
+  "how": "조항 제목",
+  "ko": "프로젝트 명칭",
+  "aliases": [],
+  "title": "TMI_PROJECT",
+  "chars": 16,
+  "subtree_chars": 825,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TMIG_GENRE": {
+  "section": "6.15.15",
+  "how": "조항 제목",
+  "ko": "게임 장르 명칭",
+  "aliases": [],
+  "title": "TMIG_GENRE",
+  "chars": 17,
+  "subtree_chars": 854,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "TM_SPORTS": {
+  "section": "6.15.16",
+  "how": "조항 제목",
+  "ko": "스포츠/레저 용어(기술/규칙 명칭)",
+  "aliases": [],
+  "title": "TM_SPORTS",
+  "chars": 28,
+  "subtree_chars": 1239,
+  "note": "TERM(TM) 소분류. 전용 조항 1:1"
+ },
+ "PERSON": {
+  "section": "6.1",
+  "how": "조항 제목",
+  "ko": "인명",
+  "aliases": [],
+  "title": "PERSON(PS)",
+  "chars": 985,
+  "subtree_chars": 8954,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "STUDY_FIELD": {
+  "section": "6.2",
+  "how": "조항 제목",
+  "ko": "학문 분야 및 학파",
+  "aliases": [],
+  "title": "STUDY_FIELD(FD)",
+  "chars": 1796,
+  "subtree_chars": 11592,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "THEORY": {
+  "section": "6.3",
+  "how": "조항 제목",
+  "ko": "이론",
+  "aliases": [],
+  "title": "THEORY(TR)",
+  "chars": 892,
+  "subtree_chars": 8191,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "ARTIFACTS": {
+  "section": "6.4",
+  "how": "조항 제목",
+  "ko": "인공물",
+  "aliases": [],
+  "title": "ARTIFACTS(AF)",
+  "chars": 1014,
+  "subtree_chars": 26808,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "ORGANIZATION": {
+  "section": "6.5",
+  "how": "조항 제목",
+  "ko": "기관 및 조직",
+  "aliases": [],
+  "title": "ORGANIZATION(OG)",
+  "chars": 2400,
+  "subtree_chars": 27156,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "LOCATION": {
+  "section": "6.6",
+  "how": "조항 제목",
+  "ko": "지명",
+  "aliases": [],
+  "title": "LOCATION(LC)",
+  "chars": 3678,
+  "subtree_chars": 34176,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "CIVILIZATION": {
+  "section": "6.7",
+  "how": "조항 제목",
+  "ko": "문명 및 문화",
+  "aliases": [],
+  "title": "CIVILIZATION(CV)",
+  "chars": 1212,
+  "subtree_chars": 35139,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "DATE": {
+  "section": "6.8",
+  "how": "조항 제목",
+  "ko": "날짜",
+  "aliases": [],
+  "title": "DATE(DT)",
+  "chars": 2692,
+  "subtree_chars": 20550,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "TIME": {
+  "section": "6.9",
+  "how": "조항 제목",
+  "ko": "시간",
+  "aliases": [],
+  "title": "TIME(TI)",
+  "chars": 1614,
+  "subtree_chars": 7508,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "QUANTITY": {
+  "section": "6.10",
+  "how": "조항 제목",
+  "ko": "수량",
+  "aliases": [],
+  "title": "QUANTITY(QT)",
+  "chars": 3061,
+  "subtree_chars": 33037,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "EVENT": {
+  "section": "6.11",
+  "how": "조항 제목",
+  "ko": "사건 및 사고",
+  "aliases": [],
+  "title": "EVENT(EV)",
+  "chars": 492,
+  "subtree_chars": 12112,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "ANIMAL": {
+  "section": "6.12",
+  "how": "조항 제목",
+  "ko": "동물",
+  "aliases": [],
+  "title": "ANIMAL(AM)",
+  "chars": 890,
+  "subtree_chars": 8114,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "PLANT": {
+  "section": "6.13",
+  "how": "조항 제목",
+  "ko": "식물",
+  "aliases": [],
+  "title": "PLANT(PT)",
+  "chars": 1211,
+  "subtree_chars": 7814,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "MATERIAL": {
+  "section": "6.14",
+  "how": "조항 제목",
+  "ko": "물질",
+  "aliases": [],
+  "title": "MATERIAL(MT)",
+  "chars": 634,
+  "subtree_chars": 6392,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ },
+ "TERM": {
+  "section": "6.15",
+  "how": "조항 제목",
+  "ko": "용어",
+  "aliases": [],
+  "title": "TERM(TM)",
+  "chars": 819,
+  "subtree_chars": 24094,
+  "note": "대분류. 하위 소분류 전체의 머리 조항"
+ }
+}

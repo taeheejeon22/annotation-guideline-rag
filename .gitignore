@@ -1,0 +1,18 @@
+# 말뭉치·동결 자료·실행 산출물·가중치는 저장소에 넣지 않는다.
+/data/
+/runs/
+/results/
+/models/
+/RAG/*_guideline_chunks*.jsonl
+/RAG/task_3/*_guideline_chunks*.jsonl
+/RAG/urimal_index.db
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+/notebook/work/
+/.kiwi-0.23.2/
+/RAG/segmentation/*.jsonl
+/RAG/segmentation/*_tagset.json
+/RAG/segmentation/지침원본_*.md
