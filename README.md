@@ -123,9 +123,9 @@ RAG 조건은 조항 단위로 나눈 지침 파일을 읽는다. 위치는 `RAG
 
 | 과제 | 지침 | Markdown 수록 범위와 만든 과정 | 공식 페이지 |
 |---|---|---|---|
-| 형태 분석 | 김일환 외(2019), 『형태 분석 말뭉치 구축』, 국립국어원. 제3장 2절 형태 분석 말뭉치 구축 지침 | 해당 지침. 보고서 PDF를 `build_old_chunks.py --task MP`와 `enrich_all.py --edition old --task MP`로 나누고 줄바꿈을 정규화한 조항 파일을 Markdown으로 옮겼다 | [국립국어원](https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1012) (공공누리 제4유형) |
-| 구문 분석 | 임성모 외(2020), 『구문 분석 말뭉치 구축』, 국립국어원. 제3장 2절 구문 분석 말뭉치 구축 지침 | 해당 지침. 형태 분석과 같은 과정(`--task DP`) | [국립국어원](https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1043) (공공누리 제1유형) |
-| 개체명 분석 | 차정원 외(2022), 『2022년 말뭉치 개체명 분석 및 개체 연결』 용역 보고서 v7.0 최종본, 국립국어원. 부록 1 개체명 분석 지침(ver. 2.5) | 부록 1과 부록 2 개체 연결 지침(7절). 프롬프트에 제시한 것은 부록 1뿐이다(`lists/clauses_ner.tsv`에 7절 없음). 보고서 PDF를 kordoc 4.22.15로 Markdown으로 바꾸고 제목 줄의 번호·깊이 등을 정리했다 | [국립국어원](https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1127) (공공누리 제1유형) |
+| 형태 분석 | 김일환 외(2019), 『형태 분석 말뭉치 구축』, 국립국어원. 제3장 2절 형태 분석 말뭉치 구축 지침 | 해당 지침. 개체명 분석과 같은 과정 | [국립국어원](https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1012) (공공누리 제4유형) |
+| 구문 분석 | 임성모 외(2020), 『구문 분석 말뭉치 구축』, 국립국어원. 제3장 2절 구문 분석 말뭉치 구축 지침 | 해당 지침. 개체명 분석과 같은 과정 | [국립국어원](https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1043) (공공누리 제1유형) |
+| 개체명 분석 | 차정원 외(2022), 『2022년 말뭉치 개체명 분석 및 개체 연결』 용역 보고서 v7.0 최종본, 국립국어원. 부록 1 개체명 분석 지침(ver. 2.5) | 부록 1과 부록 2 개체 연결 지침(7절). 프롬프트에 제시한 것은 부록 1뿐이다(`lists/clauses_ner.tsv`에 7절 없음). 보고서 PDF를 kordoc 4.22.15로 Markdown으로 바꾼 뒤, 연구자가 줄바꿈, 깨진 문자, 제목 줄의 번호·깊이 등을 직접 검토하여 고쳤다 | [국립국어원](https://www.korean.go.kr/front/reportData/reportDataView.do?report_seq=1127) (공공누리 제1유형) |
 
 ```bash
 ( set -e
@@ -138,7 +138,7 @@ cp RAG/segmentation/el2022_rev_guideline_chunks_enriched.jsonl RAG/task_3/el2022
 ```
 
 - 실험 파일은 같은 명령에 `--promote`를 주어 만들었다. `--promote`는 같은 폴더의 기존 조항 파일에서 보고서 쪽수(`report_pages`)를 물려받고 `edition`·`source`를 바꾼다. 세 필드는 제시 지침 글에 들어가지 않는다.
-- PDF에서 조항을 나누는 코드(`build_old_chunks.py`, `pdftotext` 필요)와 표지 명칭을 붙이는 코드(`enrich_all.py`, 구판 지침은 `--edition old`)도 넣었다. 줄바꿈 정규화와 Markdown으로 옮기는 단계의 스크립트는 남아 있지 않다.
+- Markdown을 쓰기 전에 형태·구문 지침 PDF에서 바로 조항을 나누던 코드(`build_old_chunks.py`, `pdftotext` 필요)와 표지 명칭을 붙이는 코드(`enrich_all.py`, 구판 지침은 `--edition old`)도 참고용으로 넣었다.
   - 보고서 PDF는 위 공식 페이지에서 받아, 한 폴더에 `(구) 최종 보고서_형태 분석 말뭉치 구축.pdf`(179쪽)와 `(구) 구문 분석 말뭉치 구축.pdf`(104쪽)라는 이름으로 둔다. 코드는 형태 76–158쪽, 구문 64–90쪽을 읽는다.
   - 코드와 파일 이름의 `dp2021`, `year=2021`은 실험 때 붙인 식별자라 그대로 두었다. 보고서의 발행연도는 위 표대로 2020이다.
   ```bash
