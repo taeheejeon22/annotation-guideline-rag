@@ -1,6 +1,6 @@
 # 주석 지침 RAG와 SFT 비교 실험 코드
 
-논문 「주석 지침은 LLM 기반 언어 주석에 유효한가? SFT 적용 여부에 따른 지침 RAG의 효과를 중심으로」의 실험 코드다. 형태 분석(과제 1), 구문 분석(과제 2), 개체명 분석(과제 3)에서 로컬 모델(Gemma 4 12B, Qwen 3.8 27B)의 Vanilla, Vanilla+RAG, SFT, SFT+RAG(추가 조건 RAFT, RAFT+RAG)와 프론티어 모델(GPT-5.6 Sol, GPT-6 Astra)의 Vanilla, Vanilla+RAG를 같은 평가 문장으로 비교한다.
+논문 「주석 지침은 LLM 기반 언어 주석에 유효한가? SFT 적용 여부에 따른 지침 RAG의 효과를 중심으로」의 실험 코드다. 형태 분석(과제 1), 구문 분석(과제 2), 개체명 분석(과제 3)에서 로컬 모델(Gemma 4 12B, Qwen 3.8 27B)의 Vanilla, Vanilla+RAG, SFT, SFT+RAG(추가 조건 RAFT, RAFT+RAG)와 프런티어 모델(GPT-5.6 Sol, GPT-6 Astra)의 Vanilla, Vanilla+RAG를 같은 평가 문장으로 비교한다.
 
 ## 공개 범위
 
@@ -11,7 +11,7 @@
 | 조항 선별이 읽는 대응표(`RAG/*_routes.json`, `RAG/*_tagset.json`, `RAG/task_3/`) | 학습된 가중치(LoRA 어댑터, 하나에 250~450MB). (공개 코드로 직접 학습 가능) |
 | 학습·검증·평가 자료의 문서·문장 ID(`lists/ids_*.tsv`), 문장별로 제시한 조항 번호(`lists/clauses_*.tsv`), 분할별 태그 빈도(`lists/tags_*.tsv`) | 모델 출력물 |
 | 판정 조항 투입 실험의 대상 목록(`lists/judged_clause/`, ID·위치·조항 번호만) | 오류 검토 시트 |
-| 실행 설정(`configs/`: 학습 36회, 추론, 프론티어 호출)과 실행 환경(`requirements-host.lock`, `docker/`) | |
+| 실행 설정(`configs/`: 학습 36회, 추론, 프런티어 호출)과 실행 환경(`requirements-host.lock`, `docker/`) | |
 | 동작 확인용 가상 표본 자료 생성기(`sample_data/`), 전체 과정 체험 노트북(`notebook/`) | |
 
 ## 공개 항목과 위치
@@ -23,7 +23,7 @@
 | (3) 데이터 분할의 문서·문장 ID와 시드 | `lists/ids_*.tsv`, 시드는 아래 「설정」 |
 | (4) 평가 문장별로 선별·제시된 조항 번호 | `lists/clauses_*.tsv`(train·dev·test 전체, 무작위 조항 조건 포함) |
 | (5) 학습 설정 파일 | `configs/training.json`(학습 36회: 최대 길이, LoRA, 학습률, 시드, 손실, 소요 시간, 라이브러리 판), `configs/inference.json`(추론 최대 길이·최대 생성 길이·디코딩) |
-| (6) 프론티어 모델의 API 호출 일자와 모델 버전 | `configs/frontier.json`(요청 모델명, 응답에 기록된 모델명, 사고 강도, temperature, 출력 상한, 응답 일자, 요청 수) |
+| (6) 프런티어 모델의 API 호출 일자와 모델 버전 | `configs/frontier.json`(요청 모델명, 응답에 기록된 모델명, 사고 강도, temperature, 출력 상한, 응답 일자, 요청 수) |
 | LoRA 어댑터, 모델 출력물 | 공개하지 않음(위 「공개 범위」). 어댑터는 공개 코드와 `configs/training.json`으로 다시 학습할 수 있다 |
 
 ## 코드 구조
@@ -40,7 +40,7 @@
                      ├─ SFT, SFT+RAG          scripts/train_evidence_sft.py --baseline
                      ├─ RAFT, RAFT+RAG        scripts/train_evidence_sft.py
                      ├─ 과제 3 여섯 조건      scripts/run_task3.py
-                     └─ 프론티어 두 조건      scripts/frontier_batch.py, task3_frontier_batch.py
+                     └─ 프런티어 두 조건      scripts/frontier_batch.py, task3_frontier_batch.py
                      │  문항당 생성 1회(greedy), 첫 출력을 JSONL 로그에 기록
                      ▼
  채점: format_v2(형식 실패 기준) + task*_evaluation ──▶ scripts/rescore_format_v2.py
@@ -62,12 +62,12 @@
 
 ```
 src/annotation_experiment/   위 표의 모듈
-scripts/                     데이터 준비, 선별 조항 고정, 조건별 실행, 프론티어 Batch 실행, 1차 집계
+scripts/                     데이터 준비, 선별 조항 고정, 조건별 실행, 프런티어 Batch 실행, 1차 집계
 scripts/analysis/            논문 표의 집계·검정(시드 평균, Holm, 문서 단위 군집 부트스트랩), 추가 조건, Kiwi 기준선, 판정 조항 투입
 RAG/                         과제 1 조항 검색기(지침 챗봇 코드, L1: 조항 본문만 반환, LLM 미사용)와 대응표, 과제 3 대응표(task_3/)
 RAG/segmentation/            조항 분할·표지 부착 코드(지침 Markdown은 직접 만들어 이 폴더에 둔다)
 prompts/                     과제·조건별 프롬프트 전문(코드에서 생성)
-configs/                     실행 설정(학습, 추론, 프론티어 호출)
+configs/                     실행 설정(학습, 추론, 프런티어 호출)
 docker/                      과제 1·2 기본 SFT·RAFT 학습 컨테이너
 lists/                       ID·조항 번호·태그 빈도 목록, 그 생성 스크립트, 제시 조항 대조(check_evidence.py)
 sample_data/                 가상 표본 자료 생성기
@@ -90,7 +90,7 @@ notebook/                    가상 표본으로 전체 과정을 돌려 보는 
   | Gemma 4 12B | 10.3–11.5GB | 15.5–17.2GB |
   | Qwen 3.8 27B | 25.0–26.0GB | 29.4–31.3GB |
 - GPU 연산 결과는 GPU 기종, NVIDIA 드라이버, CUDA 판에 따라 달라질 수 있다. 위 고정 목록으로 같은 라이브러리를 설치해도, 다른 하드웨어에서는 학습한 어댑터와 greedy 출력이 실험 때와 완전히 같게 재현되지 않을 수 있고 점수도 조금 달라질 수 있다.
-- 프론티어 모델 호출은 `.env`의 `OPENAI_API_KEY`를 읽는다.
+- 프런티어 모델 호출은 `.env`의 `OPENAI_API_KEY`를 읽는다.
 
 ## 자료 준비
 
@@ -156,7 +156,7 @@ cp RAG/segmentation/el2022_rev_guideline_chunks_enriched.jsonl RAG/task_3/el2022
 
 ### 1. 선별 조항 고정 (GPU 불필요)
 
-문장마다 제시할 조항을 실험 전에 한 번 선별해 그 조항과 지침 글을 파일로 고정한다. 모든 RAG 조건(Vanilla+RAG, SFT+RAG, RAFT+RAG, 프론티어+RAG)은 검색을 다시 하지 않고 이 파일을 읽으므로, 같은 문장에는 같은 조항이 제시된다. 학습 자료의 제시 조항은 RAFT 학습용으로 자기 조항 80% · 다른 문장의 조항 10% · 조항 없음 10%로 섞는다. 코드와 파일 이름의 `evidence`는 이 제시 조항(지침 글)을 가리킨다.
+문장마다 제시할 조항을 실험 전에 한 번 선별해 그 조항과 지침 글을 파일로 고정한다. 모든 RAG 조건(Vanilla+RAG, SFT+RAG, RAFT+RAG, 프런티어+RAG)은 검색을 다시 하지 않고 이 파일을 읽으므로, 같은 문장에는 같은 조항이 제시된다. 학습 자료의 제시 조항은 RAFT 학습용으로 자기 조항 80% · 다른 문장의 조항 10% · 조항 없음 10%로 섞는다. 코드와 파일 이름의 `evidence`는 이 제시 조항(지침 글)을 가리킨다.
 
 ```bash
 ( set -e
@@ -201,7 +201,7 @@ python scripts/run_task3.py --stage export --model $M --split test
 | 학습 1,000·5,000문장 | `--train-rows 1000` | `TASK3_TRAIN_ROWS=1000` |
 | 무작위 조항 | SFT: `--evidence-variant rand --stage eval`, Vanilla: `VRAG_EVIDENCE_VARIANT=rand` | `TASK3_EVIDENCE_VARIANT=rand --conditions vanilla_rag sft_rag` |
 
-### 3. 프론티어 모델 (OpenAI Batch API)
+### 3. 프런티어 모델 (OpenAI Batch API)
 
 `--model`, `--condition`, `--repeat`은 `=`로 붙여 쓴다(`--model=astra`). 띄어 쓰면 스크립트가 멈춘다.
 
@@ -259,7 +259,7 @@ python scripts/analysis/raft_table.py         # 표 11
 - 학습: QLoRA r 16, α 16, dropout 0, 학습률 5e-5, 배치 1 × 누적 4, 3 epoch, 학습 최대 길이 6,144토큰. 학습 시퀀스는 추론 프롬프트 토큰 + 정답 토큰이며 모든 행을 학습 전에 검증한다(`sft_tokenize.py`, `train_evidence_sft.py`의 `pretokenize`). 실행별 값은 `configs/training.json`.
 - 추론: greedy, 표에는 첫 출력만 쓴다(위 「실행 순서」), 최대 생성 768토큰(과제 3은 1,536). 추론 최대 길이(프롬프트 + 생성)는 과제 1·2의 SFT·RAFT 계열과 Vanilla+RAG가 6,912토큰, Vanilla가 2,560토큰(과제 1)·2,048토큰(과제 2), 과제 3은 모든 조건 7,680토큰이다. 실행 전에 모든 프롬프트가 이 길이 안에 드는지 확인하고 넘으면 중단한다(`audit_lengths`). 값은 `configs/inference.json`.
 - 모델: Gemma 4 12B `unsloth/gemma-4-12b-it` 55cdba0740a9765956f49501f689a66b098feda3(불러올 때 bitsandbytes 4비트 양자화), Qwen 3.8 27B `unsloth/Qwen3.8-27B-unsloth-bnb-4bit` 8aa5f05d26b7205477066e1449e0af13f762a299. 두 모델 모두 추론 모드를 끈다(Qwen `enable_thinking=False`).
-- 프론티어: OpenAI Batch API. `gpt-5.6-sol`(사고 강도 none, temperature 0, 출력 상한 768토큰·개체명 1,536토큰), `gpt-6-astra`(사고 강도 low, temperature 미지정, 출력 상한 8,192토큰). 응답에 기록된 모델명은 요청 모델명과 같다. 응답 일자: GPT-5.6 Sol 2026-10-11(과제 1 Vanilla, 과제 2)·10-13(과제 1 Vanilla+RAG)·10-21(과제 3), GPT-6 Astra 2026-10-25(1회차)·11-15(2·3회차). 조건별 값은 `configs/frontier.json`.
+- 프런티어: OpenAI Batch API. `gpt-5.6-sol`(사고 강도 none, temperature 0, 출력 상한 768토큰·개체명 1,536토큰), `gpt-6-astra`(사고 강도 low, temperature 미지정, 출력 상한 8,192토큰). 응답에 기록된 모델명은 요청 모델명과 같다. 응답 일자: GPT-5.6 Sol 2026-10-11(과제 1 Vanilla, 과제 2)·10-13(과제 1 Vanilla+RAG)·10-21(과제 3), GPT-6 Astra 2026-10-25(1회차)·11-15(2·3회차). 조건별 값은 `configs/frontier.json`.
 
 ## 표본 자료로 동작 확인
 
